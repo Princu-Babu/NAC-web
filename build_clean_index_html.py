@@ -170,10 +170,10 @@ full_html = f'''<!DOCTYPE html>
           </div>
         </div>
 
-        <!-- Expedition 2: Bir Billing -->
+        <!-- Expedition 2: Bir Billing (UPDATED WITH ACTUAL PARAGLIDING COVER PHOTO) -->
         <div class="tilt-card slide-up">
           <div class="card-img-wrapper">
-            <img src="assets/images/must_have/bir_billing_group_another.jpeg" alt="Bir Billing Paragliding Expedition">
+            <img src="assets/images/events/bir_billing/bir_billing_cover.jpeg" alt="Bir Billing Paragliding Expedition">
             <span class="card-badge badge-moderate">2400m Launch</span>
           </div>
           <div class="card-body">
@@ -292,7 +292,7 @@ full_html = f'''<!DOCTYPE html>
           </div>
         </div>
 
-        <!-- Story 2: Bir Billing -->
+        <!-- Story 2: Bir Billing Paragliding -->
         <div class="story-card slide-up">
           <div class="story-header">
             <div class="story-avatar"><img src="assets/images/logo.png" alt="NAC IIT Jammu Official Logo"></div>
@@ -302,7 +302,7 @@ full_html = f'''<!DOCTYPE html>
             </div>
           </div>
           <div class="story-media">
-            <img src="assets/images/must_have/bir_billing_group_another.jpeg" alt="Bir Billing Paragliders">
+            <img src="assets/images/events/bir_billing/bir_billing_cover.jpeg" alt="Bir Billing Paragliders">
           </div>
           <div class="story-caption-box">
             <p>Autumn light, warm cups of coffee, and the mountains for company. Bir stole our hearts with tandem paragliding and Himalayan autumn vibes 🪂☕</p>
@@ -587,4 +587,4 @@ full_html = f'''<!DOCTYPE html>
 with open(INDEX_HTML, "w", encoding="utf-8") as f:
     f.write(full_html)
 
-print("index.html updated with clean GROUP & SCENIC photos ONLY!")
+print("index.html updated with Bir Billing PARAGLIDING cover photo!")
