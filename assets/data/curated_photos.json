@@ -1,0 +1,322 @@
+[
+  {
+    "id": "kashmir-1",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_1.jpg",
+    "score": 662.36,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-2",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_2.jpg",
+    "score": 662.36,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-3",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_3.jpg",
+    "score": 657.9,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-4",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_4.jpg",
+    "score": 657.9,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-5",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_5.jpg",
+    "score": 653.53,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-6",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_6.jpg",
+    "score": 653.53,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-7",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_7.jpg",
+    "score": 653.29,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-8",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_8.jpg",
+    "score": 653.29,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-9",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_9.jpg",
+    "score": 649.76,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-10",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_10.jpg",
+    "score": 649.76,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-11",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_11.jpg",
+    "score": 645.1,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-12",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_12.jpg",
+    "score": 645.1,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-13",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_13.jpg",
+    "score": 641.15,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-14",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_14.jpg",
+    "score": 641.15,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-15",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_15.jpg",
+    "score": 639.64,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-16",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_16.jpg",
+    "score": 639.64,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-17",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_17.jpg",
+    "score": 633.2,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-18",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_18.jpg",
+    "score": 633.2,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-19",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_19.jpg",
+    "score": 631.63,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "kashmir-20",
+    "trip": "Kashmir Expedition",
+    "path": "assets/images/curated/kashmir_top_20.jpg",
+    "score": 631.63,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-1",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_1.jpg",
+    "score": 628.96,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-2",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_2.jpg",
+    "score": 628.96,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-3",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_3.jpg",
+    "score": 596.25,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-4",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_4.jpg",
+    "score": 596.25,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-5",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_5.jpg",
+    "score": 592.29,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-6",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_6.jpg",
+    "score": 592.29,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-7",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_7.jpg",
+    "score": 578.18,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-8",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_8.jpg",
+    "score": 578.18,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-9",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_9.jpg",
+    "score": 577.69,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-10",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_10.jpg",
+    "score": 577.69,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-11",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_11.jpg",
+    "score": 569.33,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-12",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_12.jpg",
+    "score": 569.33,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-13",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_13.jpg",
+    "score": 565.42,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-14",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_14.jpg",
+    "score": 565.42,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-15",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_15.jpg",
+    "score": 556.04,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-16",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_16.jpg",
+    "score": 556.04,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-17",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_17.jpg",
+    "score": 555.04,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-18",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_18.jpg",
+    "score": 555.04,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-19",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_19.jpg",
+    "score": 549.06,
+    "width": 6240,
+    "height": 4160
+  },
+  {
+    "id": "devipindi-20",
+    "trip": "Devi Pindi Sacred Canyon Trek",
+    "path": "assets/images/curated/devipindi_top_20.jpg",
+    "score": 549.06,
+    "width": 6240,
+    "height": 4160
+  }
+]
