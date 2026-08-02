@@ -913,6 +913,7 @@ section {
 @media (max-width: 1100px) {
   .nav-links { gap: 1rem; }
   .nav-links a { font-size: 0.78rem; }
+  .gallery-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
 @media (max-width: 980px) {
@@ -936,8 +937,27 @@ section {
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
+  .hero-title { font-size: clamp(2rem, 7.5vw, 3.2rem); letter-spacing: -0.5px; }
+  .hero-subtitle { font-size: 1.05rem; }
+  .hero-cta-group { flex-direction: column; width: 100%; max-width: 320px; margin: 2rem auto 0 auto; gap: 0.8rem; }
+  .hero-cta-group .btn { width: 100%; justify-content: center; padding: 0.85rem 1.5rem; }
+  
+  .section-title { font-size: 1.85rem; }
+  .section-subtitle { font-size: 0.95rem; }
+  
+  .grid-3, .grid-4, .stories-grid, .people-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 0.75rem; }
+  .gallery-item { border-radius: 12px; }
+  
+  .people-card { padding: 1.8rem 1.2rem; }
+  .story-card { border-radius: 16px; }
+}
+
+@media (max-width: 480px) {
   .footer-grid { grid-template-columns: 1fr; }
   .hero-slogan-dots { flex-direction: column; gap: 0.4rem; }
   .hero-slogan-dots span.dot { display: none; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 0.5rem; }
+  .container { padding-left: 1rem; padding-right: 1rem; }
 }

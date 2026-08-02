@@ -1,13 +1,13 @@
 import json
 from pathlib import Path
 
-VERIFIED_FILE = Path(r"D:\NAC\wev\assets\data\verified_gallery_photos.json")
+VERIFIED_FILE = Path(r"D:\NAC\wev\assets\data\aesthetic_gallery_photos.json")
 INDEX_HTML = Path(r"D:\NAC\wev\index.html")
 
 with open(VERIFIED_FILE, "r") as f:
     photos = json.load(f)
 
-print(f"Loaded {len(photos)} 100% verified genuine outdoor group & action photos for gallery.")
+print(f"Loaded {len(photos)} 100% curated elite aesthetic group & action photos for gallery.")
 
 # Build gallery items
 items_html = []
@@ -60,10 +60,10 @@ full_html = f'''<!DOCTYPE html>
     </div>
   </nav>
 
-  <!-- ===================== HERO SECTION (UPDATED WITH KASHMIR_30 HERO COVER) ===================== -->
+  <!-- ===================== HERO SECTION ===================== -->
   <section class="hero" id="hero">
     <div class="hero-bg-wrapper">
-      <img src="assets/images/hero_cover.jpg" alt="Nature and Adventure Club Kashmir Expedition Cover" class="hero-bg">
+      <img src="assets/images/hero_cover.jpg" alt="Nature and Adventure Club Expedition Cover" class="hero-bg">
     </div>
     <div class="hero-overlay"></div>
 
@@ -156,7 +156,7 @@ full_html = f'''<!DOCTYPE html>
         <!-- Expedition 1: Kashmir -->
         <div class="tilt-card slide-up">
           <div class="card-img-wrapper">
-            <img src="assets/images/hero_cover.jpg" alt="Kashmir Chapter Expedition">
+            <img src="assets/images/must_have/kashmir_group.jpeg" alt="Kashmir Chapter Expedition">
             <span class="card-badge badge-difficult">3520m Altitude</span>
           </div>
           <div class="card-body">
@@ -280,7 +280,7 @@ full_html = f'''<!DOCTYPE html>
             </div>
           </div>
           <div class="story-media">
-            <img src="assets/images/hero_cover.jpg" alt="Sonamarg Expedition">
+            <img src="assets/images/must_have/kashmir_group.jpeg" alt="Sonamarg Expedition">
           </div>
           <div class="story-caption-box">
             <p>Post end-sems, the club headed to Srinagar & Sonamarg — chased glaciers at Zojila Pass, and breathed in the cleanest air at Thajiwas! 🏔️❄️</p>
@@ -422,13 +422,13 @@ full_html = f'''<!DOCTYPE html>
     </div>
   </section>
 
-  <!-- ===================== VERIFIED OUTDOOR GROUP & ACTION STREAM ===================== -->
+  <!-- ===================== CURATED AESTHETIC GROUP STREAM ===================== -->
   <section class="bg-alt" id="gallery">
     <div class="container">
       <div class="section-header slide-up">
         <span class="section-tag">Continuous Photo Stream</span>
         <h2 class="section-title">Expedition Photo Gallery</h2>
-        <p class="section-subtitle">Verified gallery of authentic student group photos, trail treks, and paragliding action. Click any image for full-screen view.</p>
+        <p class="section-subtitle">Aesthetically curated collection of authentic student group photos, trail banner ascents, and paragliding action. Click any image for full-screen view.</p>
       </div>
 
       <div class="gallery-grid">
@@ -587,4 +587,4 @@ full_html = f'''<!DOCTYPE html>
 with open(INDEX_HTML, "w", encoding="utf-8") as f:
     f.write(full_html)
 
-print("index.html updated with kashmir_30.jpg as main Hero banner cover!")
+print("index.html updated with 100% CURATED elite aesthetic group photos!")
