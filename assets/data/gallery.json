@@ -4,299 +4,725 @@
     "trip": "Kashmir",
     "filename": "kashmir_1.jpg",
     "path": "assets/images/events/kashmir/kashmir_1.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 49.04
+    "score": 151.47,
+    "category": "kashmir"
   },
   {
     "id": "kashmir-2",
     "trip": "Kashmir",
     "filename": "kashmir_2.jpg",
     "path": "assets/images/events/kashmir/kashmir_2.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 49.04
+    "score": 151.47,
+    "category": "kashmir"
   },
   {
     "id": "kashmir-3",
     "trip": "Kashmir",
     "filename": "kashmir_3.jpg",
     "path": "assets/images/events/kashmir/kashmir_3.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 48.76
+    "score": 150.39,
+    "category": "kashmir"
   },
   {
     "id": "kashmir-4",
     "trip": "Kashmir",
     "filename": "kashmir_4.jpg",
     "path": "assets/images/events/kashmir/kashmir_4.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 48.76
+    "score": 150.39,
+    "category": "kashmir"
   },
   {
     "id": "kashmir-5",
     "trip": "Kashmir",
     "filename": "kashmir_5.jpg",
     "path": "assets/images/events/kashmir/kashmir_5.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 47.85
+    "score": 146.98,
+    "category": "kashmir"
   },
   {
     "id": "kashmir-6",
     "trip": "Kashmir",
     "filename": "kashmir_6.jpg",
     "path": "assets/images/events/kashmir/kashmir_6.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 47.85
+    "score": 146.98,
+    "category": "kashmir"
   },
   {
     "id": "kashmir-7",
     "trip": "Kashmir",
     "filename": "kashmir_7.jpg",
     "path": "assets/images/events/kashmir/kashmir_7.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 47.79
+    "score": 146.77,
+    "category": "kashmir"
   },
   {
     "id": "kashmir-8",
     "trip": "Kashmir",
     "filename": "kashmir_8.jpg",
     "path": "assets/images/events/kashmir/kashmir_8.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 47.79
+    "score": 146.77,
+    "category": "kashmir"
   },
   {
     "id": "kashmir-9",
     "trip": "Kashmir",
     "filename": "kashmir_9.jpg",
     "path": "assets/images/events/kashmir/kashmir_9.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 47.68
+    "score": 146.36,
+    "category": "kashmir"
   },
   {
     "id": "kashmir-10",
     "trip": "Kashmir",
     "filename": "kashmir_10.jpg",
     "path": "assets/images/events/kashmir/kashmir_10.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 47.68
+    "score": 146.36,
+    "category": "kashmir"
   },
   {
     "id": "kashmir-11",
     "trip": "Kashmir",
     "filename": "kashmir_11.jpg",
     "path": "assets/images/events/kashmir/kashmir_11.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 47.67
+    "score": 146.3,
+    "category": "kashmir"
   },
   {
     "id": "kashmir-12",
     "trip": "Kashmir",
     "filename": "kashmir_12.jpg",
     "path": "assets/images/events/kashmir/kashmir_12.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 47.67
+    "score": 146.3,
+    "category": "kashmir"
   },
   {
-    "id": "devi pindi-1",
+    "id": "kashmir-13",
+    "trip": "Kashmir",
+    "filename": "kashmir_13.jpg",
+    "path": "assets/images/events/kashmir/kashmir_13.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 146.0,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-14",
+    "trip": "Kashmir",
+    "filename": "kashmir_14.jpg",
+    "path": "assets/images/events/kashmir/kashmir_14.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 146.0,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-15",
+    "trip": "Kashmir",
+    "filename": "kashmir_15.jpg",
+    "path": "assets/images/events/kashmir/kashmir_15.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 145.52,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-16",
+    "trip": "Kashmir",
+    "filename": "kashmir_16.jpg",
+    "path": "assets/images/events/kashmir/kashmir_16.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 145.52,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-17",
+    "trip": "Kashmir",
+    "filename": "kashmir_17.jpg",
+    "path": "assets/images/events/kashmir/kashmir_17.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 145.44,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-18",
+    "trip": "Kashmir",
+    "filename": "kashmir_18.jpg",
+    "path": "assets/images/events/kashmir/kashmir_18.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 145.44,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-19",
+    "trip": "Kashmir",
+    "filename": "kashmir_19.jpg",
+    "path": "assets/images/events/kashmir/kashmir_19.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 145.34,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-20",
+    "trip": "Kashmir",
+    "filename": "kashmir_20.jpg",
+    "path": "assets/images/events/kashmir/kashmir_20.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 145.34,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-21",
+    "trip": "Kashmir",
+    "filename": "kashmir_21.jpg",
+    "path": "assets/images/events/kashmir/kashmir_21.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 142.52,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-22",
+    "trip": "Kashmir",
+    "filename": "kashmir_22.jpg",
+    "path": "assets/images/events/kashmir/kashmir_22.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 142.52,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-23",
+    "trip": "Kashmir",
+    "filename": "kashmir_23.jpg",
+    "path": "assets/images/events/kashmir/kashmir_23.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 142.14,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-24",
+    "trip": "Kashmir",
+    "filename": "kashmir_24.jpg",
+    "path": "assets/images/events/kashmir/kashmir_24.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 142.14,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-25",
+    "trip": "Kashmir",
+    "filename": "kashmir_25.jpg",
+    "path": "assets/images/events/kashmir/kashmir_25.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 141.68,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-26",
+    "trip": "Kashmir",
+    "filename": "kashmir_26.jpg",
+    "path": "assets/images/events/kashmir/kashmir_26.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 141.68,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-27",
+    "trip": "Kashmir",
+    "filename": "kashmir_27.jpg",
+    "path": "assets/images/events/kashmir/kashmir_27.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 141.55,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-28",
+    "trip": "Kashmir",
+    "filename": "kashmir_28.jpg",
+    "path": "assets/images/events/kashmir/kashmir_28.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 141.55,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-29",
+    "trip": "Kashmir",
+    "filename": "kashmir_29.jpg",
+    "path": "assets/images/events/kashmir/kashmir_29.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 141.49,
+    "category": "kashmir"
+  },
+  {
+    "id": "kashmir-30",
+    "trip": "Kashmir",
+    "filename": "kashmir_30.jpg",
+    "path": "assets/images/events/kashmir/kashmir_30.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 141.49,
+    "category": "kashmir"
+  },
+  {
+    "id": "devi_pindi-1",
     "trip": "Devi Pindi",
     "filename": "devi_pindi_1.jpg",
     "path": "assets/images/events/devipindi/devi_pindi_1.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 66.49
+    "score": 216.88,
+    "category": "devipindi"
   },
   {
-    "id": "devi pindi-2",
+    "id": "devi_pindi-2",
     "trip": "Devi Pindi",
     "filename": "devi_pindi_2.jpg",
     "path": "assets/images/events/devipindi/devi_pindi_2.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 66.49
+    "score": 216.88,
+    "category": "devipindi"
   },
   {
-    "id": "devi pindi-3",
+    "id": "devi_pindi-3",
     "trip": "Devi Pindi",
     "filename": "devi_pindi_3.jpg",
     "path": "assets/images/events/devipindi/devi_pindi_3.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 61.47
+    "score": 198.08,
+    "category": "devipindi"
   },
   {
-    "id": "devi pindi-4",
+    "id": "devi_pindi-4",
     "trip": "Devi Pindi",
     "filename": "devi_pindi_4.jpg",
     "path": "assets/images/events/devipindi/devi_pindi_4.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 61.47
+    "score": 198.08,
+    "category": "devipindi"
   },
   {
-    "id": "devi pindi-5",
+    "id": "devi_pindi-5",
     "trip": "Devi Pindi",
     "filename": "devi_pindi_5.jpg",
     "path": "assets/images/events/devipindi/devi_pindi_5.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 60.24
+    "score": 193.44,
+    "category": "devipindi"
   },
   {
-    "id": "devi pindi-6",
+    "id": "devi_pindi-6",
     "trip": "Devi Pindi",
     "filename": "devi_pindi_6.jpg",
     "path": "assets/images/events/devipindi/devi_pindi_6.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 60.24
+    "score": 193.44,
+    "category": "devipindi"
   },
   {
-    "id": "devi pindi-7",
+    "id": "devi_pindi-7",
     "trip": "Devi Pindi",
     "filename": "devi_pindi_7.jpg",
     "path": "assets/images/events/devipindi/devi_pindi_7.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 59.21
+    "score": 189.6,
+    "category": "devipindi"
   },
   {
-    "id": "devi pindi-8",
+    "id": "devi_pindi-8",
     "trip": "Devi Pindi",
     "filename": "devi_pindi_8.jpg",
     "path": "assets/images/events/devipindi/devi_pindi_8.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 59.21
+    "score": 189.6,
+    "category": "devipindi"
   },
   {
-    "id": "devi pindi-9",
+    "id": "devi_pindi-9",
     "trip": "Devi Pindi",
     "filename": "devi_pindi_9.jpg",
     "path": "assets/images/events/devipindi/devi_pindi_9.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 59.04
+    "score": 188.97,
+    "category": "devipindi"
   },
   {
-    "id": "devi pindi-10",
+    "id": "devi_pindi-10",
     "trip": "Devi Pindi",
     "filename": "devi_pindi_10.jpg",
     "path": "assets/images/events/devipindi/devi_pindi_10.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 59.04
+    "score": 188.97,
+    "category": "devipindi"
   },
   {
-    "id": "devi pindi-11",
+    "id": "devi_pindi-11",
     "trip": "Devi Pindi",
     "filename": "devi_pindi_11.jpg",
     "path": "assets/images/events/devipindi/devi_pindi_11.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 58.53
+    "score": 187.03,
+    "category": "devipindi"
   },
   {
-    "id": "devi pindi-12",
+    "id": "devi_pindi-12",
     "trip": "Devi Pindi",
     "filename": "devi_pindi_12.jpg",
     "path": "assets/images/events/devipindi/devi_pindi_12.jpg",
-    "tag": "Group Shot",
+    "tag": "Group Photo",
     "width": 6240,
     "height": 4160,
-    "score": 58.53
+    "score": 187.03,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-13",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_13.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_13.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 184.81,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-14",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_14.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_14.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 184.81,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-15",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_15.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_15.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 183.51,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-16",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_16.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_16.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 183.51,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-17",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_17.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_17.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 183.19,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-18",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_18.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_18.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 183.19,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-19",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_19.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_19.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 181.0,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-20",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_20.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_20.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 181.0,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-21",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_21.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_21.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 179.6,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-22",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_22.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_22.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 179.6,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-23",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_23.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_23.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 179.3,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-24",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_24.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_24.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 179.3,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-25",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_25.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_25.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 178.91,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-26",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_26.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_26.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 178.91,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-27",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_27.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_27.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 178.66,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-28",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_28.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_28.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 178.66,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-29",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_29.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_29.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 177.84,
+    "category": "devipindi"
+  },
+  {
+    "id": "devi_pindi-30",
+    "trip": "Devi Pindi",
+    "filename": "devi_pindi_30.jpg",
+    "path": "assets/images/events/devipindi/devi_pindi_30.jpg",
+    "tag": "Group Photo",
+    "width": 6240,
+    "height": 4160,
+    "score": 177.84,
+    "category": "devipindi"
   },
   {
     "id": "must_have-bir_billing_group",
     "trip": "Bir Billing",
     "filename": "bir_billing_group.png",
     "path": "assets/images/events/bir_billing/bir_billing_group.png",
-    "tag": "Must Have / Highlight",
+    "tag": "Must Have Group Photo",
     "width": 1920,
     "height": 1080,
-    "score": 100
+    "score": 100,
+    "category": "bir_billing"
   },
   {
     "id": "must_have-bir_billing_group_another",
     "trip": "Bir Billing",
     "filename": "bir_billing_group_another.jpeg",
     "path": "assets/images/events/bir_billing/bir_billing_group_another.jpeg",
-    "tag": "Must Have / Highlight",
+    "tag": "Must Have Group Photo",
     "width": 1920,
     "height": 1080,
-    "score": 100
+    "score": 100,
+    "category": "bir_billing"
   },
   {
     "id": "must_have-bir_billing_scenic",
     "trip": "Bir Billing",
     "filename": "bir_billing_scenic.jpeg",
     "path": "assets/images/events/bir_billing/bir_billing_scenic.jpeg",
-    "tag": "Must Have / Highlight",
+    "tag": "Must Have Group Photo",
     "width": 1920,
     "height": 1080,
-    "score": 100
+    "score": 100,
+    "category": "bir_billing"
   },
   {
     "id": "must_have-kashmir_group",
     "trip": "Kashmir",
     "filename": "kashmir_group.jpeg",
     "path": "assets/images/events/kashmir/kashmir_group.jpeg",
-    "tag": "Must Have / Highlight",
+    "tag": "Must Have Group Photo",
     "width": 1920,
     "height": 1080,
-    "score": 100
+    "score": 100,
+    "category": "kashmir"
   },
   {
     "id": "must_have-kashmir_photo",
     "trip": "Kashmir",
     "filename": "kashmir_photo.jpeg",
     "path": "assets/images/events/kashmir/kashmir_photo.jpeg",
-    "tag": "Must Have / Highlight",
+    "tag": "Must Have Group Photo",
     "width": 1920,
     "height": 1080,
-    "score": 100
+    "score": 100,
+    "category": "kashmir"
   },
   {
     "id": "must_have-kashmir_scenic",
     "trip": "Kashmir",
     "filename": "kashmir_scenic.jpeg",
     "path": "assets/images/events/kashmir/kashmir_scenic.jpeg",
-    "tag": "Must Have / Highlight",
+    "tag": "Must Have Group Photo",
     "width": 1920,
     "height": 1080,
-    "score": 100
+    "score": 100,
+    "category": "kashmir"
   }
 ]
