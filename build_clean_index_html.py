@@ -7,11 +7,20 @@ INDEX_HTML = Path(r"D:\NAC\wev\index.html")
 with open(STREAM_FILE, "r") as f:
     photos = json.load(f)
 
-print(f"Loaded {len(photos)} photos for photo stream.")
+# Add the 3 new Triund photos to the top of the photo stream
+triund_new_photos = [
+    "assets/images/photo_stream/triund_group_banner.jpg",
+    "assets/images/photo_stream/triund_rocky_climb.jpg",
+    "assets/images/photo_stream/triund_green_trail.jpg"
+]
 
-# Build 50 gallery items
+all_photos = triund_new_photos + [p for p in photos if p not in triund_new_photos]
+
+print(f"Total photos in stream: {len(all_photos)}")
+
+# Build gallery items
 items_html = []
-for idx, p in enumerate(photos[:50]):
+for idx, p in enumerate(all_photos[:52]):
     items_html.append(f'''        <div class="gallery-item slide-up">
           <img src="{p}" alt="Nature and Adventure Club Expedition Photo {idx+1}" loading="lazy">
           <div class="gallery-overlay">
@@ -49,7 +58,7 @@ full_html = f'''<!DOCTYPE html>
         <li><a href="#team">Team</a></li>
         <li><a href="#gallery">Gallery Stream</a></li>
         <li><a href="#stats">Milestones</a></li>
-        <li><a href="#contact" class="nav-cta">Join The Club</a></li>
+        <li><a href="#contact" class="nav-cta">Get In Touch</a></li>
       </ul>
 
       <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">
@@ -238,10 +247,10 @@ full_html = f'''<!DOCTYPE html>
           </div>
         </div>
 
-        <!-- Expedition 6: Triund -->
+        <!-- Expedition 6: Triund (UPDATED WITH GENUINE UPLOADED TRIUND GROUP PHOTO) -->
         <div class="tilt-card slide-up">
           <div class="card-img-wrapper">
-            <img src="assets/images/must_have/bir_billing_group.png" alt="Triund Ridge Trek">
+            <img src="assets/images/must_have/triund_group.jpg" alt="Triund Ridge Trek Group Banner">
             <span class="card-badge badge-moderate">2850m Peak</span>
           </div>
           <div class="card-body">
@@ -320,7 +329,29 @@ full_html = f'''<!DOCTYPE html>
             <div class="story-avatar"><img src="assets/images/nac_logo.svg" alt="NAC IIT Jammu Logo"></div>
             <div class="story-user">
               <h4>nac_iitjmu</h4>
-              <span>Devi Pindi Sacred Stream</span>
+              <span>Triund Ridge Summit</span>
+            </div>
+          </div>
+          <div class="story-media">
+            <img src="assets/images/must_have/triund_group.jpg" alt="Triund Group Summit">
+          </div>
+          <div class="story-caption-box">
+            <p>Conquered the Triund Ridge summit! Unfurled the Nature and Adventure Club banner at 2850m under the Dhauladhar skies 🏔️ Banner: Discover, Cherish, Preserve!</p>
+          </div>
+          <div class="story-actions">
+            <i class="fa-solid fa-heart" style="color: #E1306C;"></i>
+            <i class="fa-regular fa-comment"></i>
+            <i class="fa-regular fa-paper-plane"></i>
+          </div>
+        </div>
+
+        <!-- Story 4 -->
+        <div class="story-card slide-up">
+          <div class="story-header">
+            <div class="story-avatar"><img src="assets/images/nac_logo.svg" alt="NAC IIT Jammu Logo"></div>
+            <div class="story-user">
+              <h4>nac_iitjmu</h4>
+              <span>Devi Pindi Stream</span>
             </div>
           </div>
           <div class="story-media">
@@ -336,33 +367,11 @@ full_html = f'''<!DOCTYPE html>
           </div>
         </div>
 
-        <!-- Story 4 -->
-        <div class="story-card slide-up">
-          <div class="story-header">
-            <div class="story-avatar"><img src="assets/images/nac_logo.svg" alt="NAC IIT Jammu Logo"></div>
-            <div class="story-user">
-              <h4>nac_iitjmu</h4>
-              <span>Bhaderwah Snow Trail</span>
-            </div>
-          </div>
-          <div class="story-media">
-            <img src="assets/images/events/kashmir/kashmir_2.jpg" alt="Bhaderwah Snow">
-          </div>
-          <div class="story-caption-box">
-            <p>The journey is merrier always — through snow-covered trails and winter wonderlands of Bhaderwah with the best crew ❄️⛄</p>
-          </div>
-          <div class="story-actions">
-            <i class="fa-solid fa-heart" style="color: #E1306C;"></i>
-            <i class="fa-regular fa-comment"></i>
-            <i class="fa-regular fa-paper-plane"></i>
-          </div>
-        </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ===================== PEOPLE IN CHARGE SHOWCASE ===================== -->
+  <!-- ===================== PEOPLE IN CHARGE SHOWCASE (UPDATED COORDINATOR NAME: NITISH) ===================== -->
   <section class="people-section" id="team">
     <div class="container">
       <div class="section-header slide-up">
@@ -387,13 +396,13 @@ full_html = f'''<!DOCTYPE html>
           </div>
         </div>
 
-        <!-- Nitish Rathee -->
+        <!-- Nitish (NAME UPDATED AS REQUESTED) -->
         <div class="people-card slide-up">
           <div class="people-avatar-wrapper">
-            <img src="assets/images/team/nitish_rathee.jpeg" alt="Nitish Rathee">
+            <img src="assets/images/team/nitish_rathee.jpeg" alt="Nitish">
           </div>
           <span class="people-role-badge" style="background: rgba(231,111,81,0.15); color: var(--saffron);">Executive Lead</span>
-          <h3 class="people-name">Nitish Rathee</h3>
+          <h3 class="people-name">Nitish</h3>
           <p class="people-title">Club Coordinator (+91 7015343304)</p>
           <p class="people-bio">Leading expedition logistics, trail scouting, paragliding partnerships, and mountain emergency response.</p>
           <div class="people-contact-links">
@@ -486,66 +495,45 @@ full_html = f'''<!DOCTYPE html>
     </div>
   </section>
 
-  <!-- ===================== CONTACT & REGISTRATION ===================== -->
+  <!-- ===================== DIRECT CONTACT SHOWCASE (FORM REMOVED AS REQUESTED) ===================== -->
   <section class="bg-white" id="contact">
     <div class="container">
-      <div class="contact-grid">
+      <div class="section-header slide-up">
+        <span class="section-tag">Direct Communication</span>
+        <h2 class="section-title">Get In Touch With The Club</h2>
+        <p class="section-subtitle">Connect directly with our student coordinators or visit us at IIT Jammu campus.</p>
+      </div>
+
+      <div class="grid-3" style="max-width: 1100px; margin: 0 auto;">
         
-        <div class="slide-in-left">
-          <span class="section-tag">Get In Touch</span>
-          <h2 class="section-title" style="text-align: left;">Join The Next Expedition</h2>
-          <p style="color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; margin-bottom: 2.5rem;">
-            Ready to step into the wild? Reach out to our student coordinators or drop a message to register for upcoming Himalayan treks!
-          </p>
-
-          <div style="display: flex; flex-direction: column; gap: 1.8rem;">
-            <div style="display: flex; gap: 1rem; align-items: flex-start;">
-              <div class="icon-btn" style="background: rgba(231,111,81,0.12); color: var(--saffron); border: None; width: 48px; height: 48px; font-size: 1.3rem;"><i class="fa-solid fa-phone"></i></div>
-              <div>
-                <h4 style="font-size: 1.05rem;">Coordinator Contact</h4>
-                <p style="color: var(--text-muted); font-weight: 600;">Nitish Rathee: <a href="tel:7015343304" style="color: var(--saffron);">+91 7015343304</a></p>
-              </div>
-            </div>
-
-            <div style="display: flex; gap: 1rem; align-items: flex-start;">
-              <div class="icon-btn" style="background: rgba(27,67,50,0.12); color: var(--primary); border: None; width: 48px; height: 48px; font-size: 1.3rem;"><i class="fa-solid fa-envelope"></i></div>
-              <div>
-                <h4 style="font-size: 1.05rem;">Official Email</h4>
-                <p style="color: var(--text-muted);"><a href="mailto:nac@iitjammu.ac.in" style="color: var(--primary); font-weight: 600;">nac@iitjammu.ac.in</a></p>
-              </div>
-            </div>
-
-            <div style="display: flex; gap: 1rem; align-items: flex-start;">
-              <div class="icon-btn" style="background: rgba(2,132,199,0.12); color: #0284C7; border: None; width: 48px; height: 48px; font-size: 1.3rem;"><i class="fa-brands fa-instagram"></i></div>
-              <div>
-                <h4 style="font-size: 1.05rem;">Instagram Handle</h4>
-                <p style="color: var(--text-muted);"><a href="https://www.instagram.com/nac_iitjmu/" target="_blank" style="color: #0284C7; font-weight: 600;">@nac_iitjmu</a></p>
-              </div>
-            </div>
+        <!-- Phone Lead -->
+        <div class="people-card slide-up" style="background: var(--bg-main); text-align: center; padding: 2.5rem 1.5rem;">
+          <div class="icon-btn" style="background: rgba(231,111,81,0.15); color: var(--saffron); border: none; width: 60px; height: 60px; font-size: 1.6rem; margin: 0 auto 1.2rem auto;">
+            <i class="fa-solid fa-phone"></i>
           </div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Coordinator Contact</h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.2rem;">Nitish (Club Coordinator)</p>
+          <a href="tel:7015343304" class="btn btn-saffron" style="padding: 0.6rem 1.5rem; font-size: 0.9rem;"><i class="fa-solid fa-phone"></i> Call +91 7015343304</a>
         </div>
 
-        <div class="contact-card slide-in-right">
-          <h3 style="font-size: 1.4rem; margin-bottom: 1.2rem;">Register Your Interest</h3>
-          <form onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent to Coordinator Nitish Rathee (+91 7015343304).'); this.reset();">
-            <div class="form-group">
-              <label>Full Name *</label>
-              <input type="text" class="form-control" placeholder="Enter your full name" required>
-            </div>
-            <div class="form-group">
-              <label>Email Address / Student ID *</label>
-              <input type="email" class="form-control" placeholder="name@iitjammu.ac.in" required>
-            </div>
-            <div class="form-group">
-              <label>Phone / WhatsApp Number *</label>
-              <input type="tel" class="form-control" placeholder="+91 9876543210" required>
-            </div>
-            <div class="form-group">
-              <label>Message / Expedition Query *</label>
-              <textarea class="form-control" rows="4" placeholder="Which trek would you like to join?" required></textarea>
-            </div>
-            <button type="submit" class="btn btn-saffron" style="width: 100%; justify-content: center;"><i class="fa-solid fa-paper-plane"></i> Submit Registration</button>
-          </form>
+        <!-- Official Email -->
+        <div class="people-card slide-up" style="background: var(--bg-main); text-align: center; padding: 2.5rem 1.5rem;">
+          <div class="icon-btn" style="background: rgba(27,67,50,0.15); color: var(--primary); border: none; width: 60px; height: 60px; font-size: 1.6rem; margin: 0 auto 1.2rem auto;">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Official Club Email</h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.2rem;">nac@iitjammu.ac.in</p>
+          <a href="mailto:nac@iitjammu.ac.in" class="btn btn-saffron" style="background: var(--primary); padding: 0.6rem 1.5rem; font-size: 0.9rem;"><i class="fa-solid fa-paper-plane"></i> Send Email</a>
+        </div>
+
+        <!-- Instagram -->
+        <div class="people-card slide-up" style="background: var(--bg-main); text-align: center; padding: 2.5rem 1.5rem;">
+          <div class="icon-btn" style="background: rgba(2,132,199,0.15); color: #0284C7; border: none; width: 60px; height: 60px; font-size: 1.6rem; margin: 0 auto 1.2rem auto;">
+            <i class="fa-brands fa-instagram"></i>
+          </div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Instagram Handle</h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.2rem;">@nac_iitjmu</p>
+          <a href="https://www.instagram.com/nac_iitjmu/" target="_blank" class="btn btn-saffron" style="background: #0284C7; padding: 0.6rem 1.5rem; font-size: 0.9rem;"><i class="fa-brands fa-instagram"></i> Visit Instagram</a>
         </div>
 
       </div>
@@ -578,7 +566,7 @@ full_html = f'''<!DOCTYPE html>
         <div class="footer-col">
           <h3>Direct Contact</h3>
           <div class="footer-links">
-            <a href="tel:7015343304">Nitish Rathee: +91 7015343304</a>
+            <a href="tel:7015343304">Nitish: +91 7015343304</a>
             <a href="mailto:nac@iitjammu.ac.in">nac@iitjammu.ac.in</a>
             <a href="https://www.instagram.com/nac_iitjmu/" target="_blank">@nac_iitjmu</a>
           </div>
@@ -608,4 +596,4 @@ full_html = f'''<!DOCTYPE html>
 with open(INDEX_HTML, "w", encoding="utf-8") as f:
     f.write(full_html)
 
-print("index.html updated with clean SVG logo emblem and non-overlapping navbar HTML!")
+print("index.html updated with genuine Triund photos, removed contact form, and coordinator name Nitish!")

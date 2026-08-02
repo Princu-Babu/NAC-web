@@ -4,3 +4,5 @@ assets/images/raw_trips/
 ebsb_ref/
 node_modules/
 .DS_Store
+
+.vercel
