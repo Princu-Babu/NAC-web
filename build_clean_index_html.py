@@ -37,7 +37,7 @@ full_html = f'''<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nature and Adventure Club | IIT Jammu</title>
   <meta name="description" content="Discover, Cherish, Preserve! Official website of the Nature and Adventure Club at IIT Jammu. Exploring Himalayan trails, paragliding, and wilderness camping.">
-  <link rel="icon" type="image/svg+xml" href="assets/images/nac_logo.svg">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
   <link rel="stylesheet" href="index.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -47,7 +47,7 @@ full_html = f'''<!DOCTYPE html>
   <nav class="navbar" id="navbar">
     <div class="container navbar-container">
       <a href="#hero" class="logo">
-        <img src="assets/images/nac_logo.svg" alt="NAC IIT Jammu Logo">
+        <img src="assets/images/logo.png" alt="NAC IIT Jammu Official Logo">
         <span class="logo-text">NAC IIT Jammu</span>
       </a>
       
@@ -247,7 +247,7 @@ full_html = f'''<!DOCTYPE html>
           </div>
         </div>
 
-        <!-- Expedition 6: Triund (UPDATED WITH GENUINE UPLOADED TRIUND GROUP PHOTO) -->
+        <!-- Expedition 6: Triund -->
         <div class="tilt-card slide-up">
           <div class="card-img-wrapper">
             <img src="assets/images/must_have/triund_group.jpg" alt="Triund Ridge Trek Group Banner">
@@ -282,7 +282,7 @@ full_html = f'''<!DOCTYPE html>
         <!-- Story 1 -->
         <div class="story-card slide-up">
           <div class="story-header">
-            <div class="story-avatar"><img src="assets/images/nac_logo.svg" alt="NAC IIT Jammu Logo"></div>
+            <div class="story-avatar"><img src="assets/images/logo.png" alt="NAC IIT Jammu Official Logo"></div>
             <div class="story-user">
               <h4>nac_iitjmu</h4>
               <span>Sonamarg & Zojila Pass</span>
@@ -304,7 +304,7 @@ full_html = f'''<!DOCTYPE html>
         <!-- Story 2 -->
         <div class="story-card slide-up">
           <div class="story-header">
-            <div class="story-avatar"><img src="assets/images/nac_logo.svg" alt="NAC IIT Jammu Logo"></div>
+            <div class="story-avatar"><img src="assets/images/logo.png" alt="NAC IIT Jammu Official Logo"></div>
             <div class="story-user">
               <h4>nac_iitjmu</h4>
               <span>Bir Billing Take-Off</span>
@@ -326,7 +326,7 @@ full_html = f'''<!DOCTYPE html>
         <!-- Story 3 -->
         <div class="story-card slide-up">
           <div class="story-header">
-            <div class="story-avatar"><img src="assets/images/nac_logo.svg" alt="NAC IIT Jammu Logo"></div>
+            <div class="story-avatar"><img src="assets/images/logo.png" alt="NAC IIT Jammu Official Logo"></div>
             <div class="story-user">
               <h4>nac_iitjmu</h4>
               <span>Triund Ridge Summit</span>
@@ -348,7 +348,7 @@ full_html = f'''<!DOCTYPE html>
         <!-- Story 4 -->
         <div class="story-card slide-up">
           <div class="story-header">
-            <div class="story-avatar"><img src="assets/images/nac_logo.svg" alt="NAC IIT Jammu Logo"></div>
+            <div class="story-avatar"><img src="assets/images/logo.png" alt="NAC IIT Jammu Official Logo"></div>
             <div class="story-user">
               <h4>nac_iitjmu</h4>
               <span>Devi Pindi Stream</span>
@@ -371,7 +371,7 @@ full_html = f'''<!DOCTYPE html>
     </div>
   </section>
 
-  <!-- ===================== PEOPLE IN CHARGE SHOWCASE (UPDATED COORDINATOR NAME: NITISH) ===================== -->
+  <!-- ===================== PEOPLE IN CHARGE SHOWCASE ===================== -->
   <section class="people-section" id="team">
     <div class="container">
       <div class="section-header slide-up">
@@ -396,7 +396,7 @@ full_html = f'''<!DOCTYPE html>
           </div>
         </div>
 
-        <!-- Nitish (NAME UPDATED AS REQUESTED) -->
+        <!-- Nitish -->
         <div class="people-card slide-up">
           <div class="people-avatar-wrapper">
             <img src="assets/images/team/nitish_rathee.jpeg" alt="Nitish">
@@ -495,7 +495,7 @@ full_html = f'''<!DOCTYPE html>
     </div>
   </section>
 
-  <!-- ===================== DIRECT CONTACT SHOWCASE (FORM REMOVED AS REQUESTED) ===================== -->
+  <!-- ===================== DIRECT CONTACT SHOWCASE ===================== -->
   <section class="bg-white" id="contact">
     <div class="container">
       <div class="section-header slide-up">
@@ -546,7 +546,7 @@ full_html = f'''<!DOCTYPE html>
       <div class="footer-grid">
         <div class="footer-col">
           <div class="logo" style="margin-bottom: 1rem;">
-            <img src="assets/images/nac_logo.svg" alt="Nature and Adventure Club Logo">
+            <img src="assets/images/logo.png" alt="Nature and Adventure Club Logo">
             <span>NAC IIT Jammu</span>
           </div>
           <p style="color: #94A3B8; font-size: 0.95rem; line-height: 1.6;">Bringing together student mountaineers and nature lovers at IIT Jammu — one trail at a time.</p>
@@ -596,4 +596,4 @@ full_html = f'''<!DOCTYPE html>
 with open(INDEX_HTML, "w", encoding="utf-8") as f:
     f.write(full_html)
 
-print("index.html updated with genuine Triund photos, removed contact form, and coordinator name Nitish!")
+print("index.html updated with official uploaded club logo png!")
