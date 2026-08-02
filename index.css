@@ -938,6 +938,9 @@ section {
 }
 
 @media (max-width: 768px) {
+  .hero-bg {
+    object-position: 75% center !important;
+  }
   .hero-title { font-size: clamp(2rem, 7.5vw, 3.2rem); letter-spacing: -0.5px; }
   .hero-subtitle { font-size: 1.05rem; }
   .hero-cta-group { flex-direction: column; width: 100%; max-width: 320px; margin: 2rem auto 0 auto; gap: 0.8rem; }
@@ -955,6 +958,9 @@ section {
 }
 
 @media (max-width: 480px) {
+  .hero-bg {
+    object-position: 80% center !important;
+  }
   .footer-grid { grid-template-columns: 1fr; }
   .hero-slogan-dots { flex-direction: column; gap: 0.4rem; }
   .hero-slogan-dots span.dot { display: none; }
