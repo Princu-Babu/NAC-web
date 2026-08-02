@@ -1,31 +1,21 @@
 import json
 from pathlib import Path
 
-STREAM_FILE = Path(r"D:\NAC\wev\assets\data\stream_photos.json")
+STREAM_FILE = Path(r"D:\NAC\wev\assets\data\group_stream_photos.json")
 INDEX_HTML = Path(r"D:\NAC\wev\index.html")
 
 with open(STREAM_FILE, "r") as f:
     photos = json.load(f)
 
-# Add the 4 new genuine event photos to the very top of the photo stream
-new_event_photos = [
-    "assets/images/photo_stream/kheermala_group.png",
-    "assets/images/photo_stream/patnitop_group.png",
-    "assets/images/photo_stream/plantation_group.png",
-    "assets/images/photo_stream/triund_group.jpg"
-]
+print(f"Loaded {len(photos)} filtered group & scenic landscape photos for gallery.")
 
-all_photos = new_event_photos + [p for p in photos if p not in new_event_photos]
-
-print(f"Total photos in stream: {len(all_photos)}")
-
-# Build gallery items
+# Build 45 group gallery items
 items_html = []
-for idx, p in enumerate(all_photos[:54]):
+for idx, p in enumerate(photos[:45]):
     items_html.append(f'''        <div class="gallery-item slide-up">
-          <img src="{p}" alt="Nature and Adventure Club Expedition Photo {idx+1}" loading="lazy">
+          <img src="{p}" alt="Nature and Adventure Club Group Expedition Photo {idx+1}" loading="lazy">
           <div class="gallery-overlay">
-            <span>Himalayan Expedition Moment 🏔️</span>
+            <span>Group Expedition Memory 🏔️</span>
           </div>
         </div>''')
 
@@ -214,7 +204,7 @@ full_html = f'''<!DOCTYPE html>
           </div>
         </div>
 
-        <!-- Expedition 4: KHEERMALA TREK (UPDATED WITH GENUINE KHEERMALA PHOTO AND TEXT) -->
+        <!-- Expedition 4: KHEERMALA TREK -->
         <div class="tilt-card slide-up">
           <div class="card-img-wrapper">
             <img src="assets/images/events/kheermala/kheermala_group.png" alt="Kheermala Trek Memories">
@@ -432,13 +422,13 @@ full_html = f'''<!DOCTYPE html>
     </div>
   </section>
 
-  <!-- ===================== CONTINUOUS PHOTO STREAM ===================== -->
+  <!-- ===================== CONTINUOUS GROUP & SCENIC PHOTO STREAM ===================== -->
   <section class="bg-alt" id="gallery">
     <div class="container">
       <div class="section-header slide-up">
         <span class="section-tag">Continuous Photo Stream</span>
         <h2 class="section-title">Expedition Photo Gallery</h2>
-        <p class="section-subtitle">50+ authentic high-resolution group photos & scenic mountain vistas captured across our trips. Click any image for full-screen view.</p>
+        <p class="section-subtitle">Curated collection of authentic group photos & scenic mountain vistas captured across our trips. Click any image for full-screen view.</p>
       </div>
 
       <div class="gallery-grid">
@@ -597,4 +587,4 @@ full_html = f'''<!DOCTYPE html>
 with open(INDEX_HTML, "w", encoding="utf-8") as f:
     f.write(full_html)
 
-print("index.html updated with Kheermala Trek card, Patnitop group photo, Plantation photo, and zero Bhaderwah mentions!")
+print("index.html updated with clean GROUP & SCENIC photos ONLY!")
