@@ -1,5 +1,5 @@
 /**
- * Nature and Adventure Club (NAC) IIT Jammu - Interactive JavaScript Engine
+ * Nature and Adventure Club (NAC) IIT Jammu - Production Engine
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -38,8 +38,8 @@ document.addEventListener('DOMContentLoaded', () => {
   if (hero && heroBg) {
     hero.addEventListener('mousemove', (e) => {
       const { clientX, clientY } = e;
-      const xPos = (clientX / window.innerWidth - 0.5) * 20;
-      const yPos = (clientY / window.innerHeight - 0.5) * 20;
+      const xPos = (clientX / window.innerWidth - 0.5) * 15;
+      const yPos = (clientY / window.innerHeight - 0.5) * 15;
       heroBg.style.transform = `scale(1.08) translate(${xPos}px, ${yPos}px)`;
     });
 
@@ -57,10 +57,10 @@ document.addEventListener('DOMContentLoaded', () => {
       const y = e.clientY - rect.top;
       const centerX = rect.width / 2;
       const centerY = rect.height / 2;
-      const rotateX = ((y - centerY) / centerY) * -8;
-      const rotateY = ((x - centerX) / centerX) * 8;
+      const rotateX = ((y - centerY) / centerY) * -6;
+      const rotateY = ((x - centerX) / centerX) * 6;
 
-      card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-8px)`;
+      card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
     });
 
     card.addEventListener('mouseleave', () => {
@@ -78,36 +78,12 @@ document.addEventListener('DOMContentLoaded', () => {
         observer.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.15, rootMargin: "0px 0px -50px 0px" });
+  }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
 
   revealElements.forEach(el => revealObserver.observe(el));
 
-  // ===================== 5. GALLERY CATEGORY FILTER =====================
-  const filterBtns = document.querySelectorAll('.filter-btn');
-  const galleryItems = document.querySelectorAll('.gallery-item');
-
-  filterBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      filterBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-
-      const filter = btn.getAttribute('data-filter');
-
-      galleryItems.forEach(item => {
-        const category = item.getAttribute('data-category');
-        if (filter === 'all' || category === filter) {
-          item.style.display = 'block';
-          setTimeout(() => { item.style.opacity = '1'; item.style.transform = 'scale(1)'; }, 10);
-        } else {
-          item.style.opacity = '0';
-          item.style.transform = 'scale(0.8)';
-          setTimeout(() => { item.style.display = 'none'; }, 300);
-        }
-      });
-    });
-  });
-
-  // ===================== 6. LIGHTBOX MODAL =====================
+  // ===================== 5. CONTINUOUS GALLERY LIGHTBOX =====================
+  const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
   const lightbox = document.getElementById('lightbox-modal');
   const lightboxImg = document.getElementById('lightbox-img');
   const lightboxCaption = document.getElementById('lightbox-caption');
@@ -116,11 +92,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const lightboxNext = document.getElementById('lightbox-next');
 
   let currentGalleryIndex = 0;
-  let activeGalleryItems = [];
 
   function updateLightbox() {
-    if (activeGalleryItems.length === 0) return;
-    const currentItem = activeGalleryItems[currentGalleryIndex];
+    if (galleryItems.length === 0) return;
+    const currentItem = galleryItems[currentGalleryIndex];
     const img = currentItem.querySelector('img');
     const span = currentItem.querySelector('.gallery-overlay span');
 
@@ -134,10 +109,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   galleryItems.forEach((item, index) => {
     item.addEventListener('click', () => {
-      activeGalleryItems = Array.from(galleryItems).filter(el => el.style.display !== 'none');
-      currentGalleryIndex = activeGalleryItems.indexOf(item);
-      if (currentGalleryIndex === -1) currentGalleryIndex = 0;
-      
+      currentGalleryIndex = index;
       updateLightbox();
       lightbox?.classList.add('active');
       document.body.style.overflow = 'hidden';
@@ -156,13 +128,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
   lightboxPrev?.addEventListener('click', (e) => {
     e.stopPropagation();
-    currentGalleryIndex = (currentGalleryIndex - 1 + activeGalleryItems.length) % activeGalleryItems.length;
+    currentGalleryIndex = (currentGalleryIndex - 1 + galleryItems.length) % galleryItems.length;
     updateLightbox();
   });
 
   lightboxNext?.addEventListener('click', (e) => {
     e.stopPropagation();
-    currentGalleryIndex = (currentGalleryIndex + 1) % activeGalleryItems.length;
+    currentGalleryIndex = (currentGalleryIndex + 1) % galleryItems.length;
     updateLightbox();
   });
 
@@ -170,20 +142,20 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!lightbox?.classList.contains('active')) return;
     if (e.key === 'Escape') closeLightbox();
     if (e.key === 'ArrowLeft') {
-      currentGalleryIndex = (currentGalleryIndex - 1 + activeGalleryItems.length) % activeGalleryItems.length;
+      currentGalleryIndex = (currentGalleryIndex - 1 + galleryItems.length) % galleryItems.length;
       updateLightbox();
     }
     if (e.key === 'ArrowRight') {
-      currentGalleryIndex = (currentGalleryIndex + 1) % activeGalleryItems.length;
+      currentGalleryIndex = (currentGalleryIndex + 1) % galleryItems.length;
       updateLightbox();
     }
   });
 
-  // ===================== 7. STAT COUNTERS =====================
+  // ===================== 6. STAT COUNTERS =====================
   const statNumbers = document.querySelectorAll('.stat-number');
   let counted = false;
 
-  const statsSection = document.querySelector('.stats-section');
+  const statsSection = document.querySelector('.bg-forest');
   if (statsSection && statNumbers.length > 0) {
     const statsObserver = new IntersectionObserver((entries) => {
       if (entries[0].isIntersecting && !counted) {
@@ -208,7 +180,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
         counted = true;
       }
-    }, { threshold: 0.5 });
+    }, { threshold: 0.4 });
 
     statsObserver.observe(statsSection);
   }
