@@ -7,20 +7,21 @@ INDEX_HTML = Path(r"D:\NAC\wev\index.html")
 with open(STREAM_FILE, "r") as f:
     photos = json.load(f)
 
-# Add the 3 new Triund photos to the top of the photo stream
-triund_new_photos = [
-    "assets/images/photo_stream/triund_group_banner.jpg",
-    "assets/images/photo_stream/triund_rocky_climb.jpg",
-    "assets/images/photo_stream/triund_green_trail.jpg"
+# Add the 4 new genuine event photos to the very top of the photo stream
+new_event_photos = [
+    "assets/images/photo_stream/kheermala_group.png",
+    "assets/images/photo_stream/patnitop_group.png",
+    "assets/images/photo_stream/plantation_group.png",
+    "assets/images/photo_stream/triund_group.jpg"
 ]
 
-all_photos = triund_new_photos + [p for p in photos if p not in triund_new_photos]
+all_photos = new_event_photos + [p for p in photos if p not in new_event_photos]
 
 print(f"Total photos in stream: {len(all_photos)}")
 
 # Build gallery items
 items_html = []
-for idx, p in enumerate(all_photos[:52]):
+for idx, p in enumerate(all_photos[:54]):
     items_html.append(f'''        <div class="gallery-item slide-up">
           <img src="{p}" alt="Nature and Adventure Club Expedition Photo {idx+1}" loading="lazy">
           <div class="gallery-overlay">
@@ -127,7 +128,7 @@ full_html = f'''<!DOCTYPE html>
           <div class="card-body text-center">
             <div style="font-size: 2.5rem; color: var(--saffron); margin-bottom: 1rem;"><i class="fa-solid fa-mountain-sun"></i></div>
             <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Snow Expeditions</h3>
-            <p style="color: var(--text-muted); font-size: 0.9rem;">Multi-day snow passes to Sonamarg, Zojila, and Bhaderwah winter wonderlands.</p>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">Multi-day snow passes to Sonamarg, Zojila, and uncharted Himalayan wonderlands.</p>
           </div>
         </div>
 
@@ -141,9 +142,9 @@ full_html = f'''<!DOCTYPE html>
 
         <div class="tilt-card slide-up">
           <div class="card-body text-center">
-            <div style="font-size: 2.5rem; color: #D97706; margin-bottom: 1rem;"><i class="fa-solid fa-campground"></i></div>
-            <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Wilderness Camping</h3>
-            <p style="color: var(--text-muted); font-size: 0.9rem;">Starlit mountain ridge camps, survival skills, bonfire sessions, and Leave No Trace pledges.</p>
+            <div style="font-size: 2.5rem; color: #D97706; margin-bottom: 1rem;"><i class="fa-solid fa-tree"></i></div>
+            <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Conservation & Plantation</h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">Campus green drives, wilderness cleanups, starlit camps, and Leave No Trace environmental pledges.</p>
           </div>
         </div>
       </div>
@@ -213,19 +214,19 @@ full_html = f'''<!DOCTYPE html>
           </div>
         </div>
 
-        <!-- Expedition 4: Bhaderwah -->
+        <!-- Expedition 4: KHEERMALA TREK (UPDATED WITH GENUINE KHEERMALA PHOTO AND TEXT) -->
         <div class="tilt-card slide-up">
           <div class="card-img-wrapper">
-            <img src="assets/images/events/kashmir/kashmir_1.jpg" alt="Bhaderwah Snow Trek">
-            <span class="card-badge badge-moderate">Winter Trail</span>
+            <img src="assets/images/events/kheermala/kheermala_group.png" alt="Kheermala Trek Memories">
+            <span class="card-badge badge-moderate">Uncharted Trail</span>
           </div>
           <div class="card-body">
-            <div class="card-location"><i class="fa-solid fa-location-dot"></i> Bhaderwah Valley, J&K</div>
-            <h3 class="card-title">Bhaderwah Winter Snow Trek</h3>
-            <p class="card-desc">Snow-covered trails, crisp winter air, and pine forests blanketed in white in the mini-Kashmir of Jammu.</p>
+            <div class="card-location"><i class="fa-solid fa-location-dot"></i> Kheermala, Jammu & Kashmir</div>
+            <h3 class="card-title">Kheermala Himalayan Trek</h3>
+            <p class="card-desc">Orchestrated on January 28, 2024 to foster a spirit of adventure among students and unveil uncharted Himalayan territories.</p>
             <div class="card-footer">
-              <span><i class="fa-solid fa-users"></i> 30 Trekkers</span>
-              <span style="color: var(--saffron);"><i class="fa-solid fa-calendar-days"></i> Winter Snow</span>
+              <span><i class="fa-solid fa-users"></i> Student Crew</span>
+              <span style="color: var(--saffron);"><i class="fa-solid fa-calendar-days"></i> Jan 28, 2024</span>
             </div>
           </div>
         </div>
@@ -233,7 +234,7 @@ full_html = f'''<!DOCTYPE html>
         <!-- Expedition 5: Patnitop -->
         <div class="tilt-card slide-up">
           <div class="card-img-wrapper">
-            <img src="assets/images/events/devipindi/devi_pindi_3.jpg" alt="Patnitop & Nathatop Camping">
+            <img src="assets/images/events/patnitop/patnitop_group.png" alt="Patnitop & Nathatop Camping">
             <span class="card-badge badge-easy">Camping</span>
           </div>
           <div class="card-body">
@@ -268,7 +269,7 @@ full_html = f'''<!DOCTYPE html>
     </div>
   </section>
 
-  <!-- ===================== INSTAGRAM CHRONICLES & STORIES (BHADERWAH CARD REMOVED) ===================== -->
+  <!-- ===================== INSTAGRAM CHRONICLES & STORIES ===================== -->
   <section class="stories-section bg-white" id="stories">
     <div class="container">
       <div class="section-header slide-up">
@@ -323,7 +324,29 @@ full_html = f'''<!DOCTYPE html>
           </div>
         </div>
 
-        <!-- Story 3: Triund Ridge Banner -->
+        <!-- Story 3: Kheermala Trek Memories -->
+        <div class="story-card slide-up">
+          <div class="story-header">
+            <div class="story-avatar"><img src="assets/images/logo.png" alt="NAC IIT Jammu Official Logo"></div>
+            <div class="story-user">
+              <h4>nac_iitjmu</h4>
+              <span>Kheermala Trek Memories</span>
+            </div>
+          </div>
+          <div class="story-media">
+            <img src="assets/images/events/kheermala/kheermala_group.png" alt="Kheermala Trek Memories">
+          </div>
+          <div class="story-caption-box">
+            <p>Kheermala Trek Memories 🏔️ ! The Nature and Adventure Club of #iitjammu orchestrated an exhilarating Kheermala Trek on January 28, 2024 to foster adventure & unveil uncharted Himalayan territories. 🏔️✨</p>
+          </div>
+          <div class="story-actions">
+            <i class="fa-solid fa-heart" style="color: #E1306C;"></i>
+            <i class="fa-regular fa-comment"></i>
+            <i class="fa-regular fa-paper-plane"></i>
+          </div>
+        </div>
+
+        <!-- Story 4: Triund Ridge Banner -->
         <div class="story-card slide-up">
           <div class="story-header">
             <div class="story-avatar"><img src="assets/images/logo.png" alt="NAC IIT Jammu Official Logo"></div>
@@ -574,4 +597,4 @@ full_html = f'''<!DOCTYPE html>
 with open(INDEX_HTML, "w", encoding="utf-8") as f:
     f.write(full_html)
 
-print("index.html updated: Bhaderwah story card removed completely!")
+print("index.html updated with Kheermala Trek card, Patnitop group photo, Plantation photo, and zero Bhaderwah mentions!")
