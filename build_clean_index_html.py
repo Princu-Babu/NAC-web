@@ -28,7 +28,7 @@ full_html = f'''<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nature and Adventure Club | IIT Jammu</title>
   <meta name="description" content="Discover, Cherish, Preserve! Official website of the Nature and Adventure Club at IIT Jammu. Exploring Himalayan trails, paragliding, and wilderness camping.">
-  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="icon" type="image/svg+xml" href="assets/images/nac_logo.svg">
   <link rel="stylesheet" href="index.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -38,9 +38,8 @@ full_html = f'''<!DOCTYPE html>
   <nav class="navbar" id="navbar">
     <div class="container navbar-container">
       <a href="#hero" class="logo">
-        <img src="assets/images/logo.png" alt="Nature and Adventure Club Logo">
-        <span>Nature & Adventure Club</span>
-        <span class="logo-badge">IIT Jammu</span>
+        <img src="assets/images/nac_logo.svg" alt="NAC IIT Jammu Logo">
+        <span class="logo-text">NAC IIT Jammu</span>
       </a>
       
       <ul class="nav-links" id="nav-links">
@@ -50,7 +49,7 @@ full_html = f'''<!DOCTYPE html>
         <li><a href="#team">Team</a></li>
         <li><a href="#gallery">Gallery Stream</a></li>
         <li><a href="#stats">Milestones</a></li>
-        <li><a href="#contact" class="nav-cta">Join the Club</a></li>
+        <li><a href="#contact" class="nav-cta">Join The Club</a></li>
       </ul>
 
       <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">
@@ -274,7 +273,7 @@ full_html = f'''<!DOCTYPE html>
         <!-- Story 1 -->
         <div class="story-card slide-up">
           <div class="story-header">
-            <div class="story-avatar"><img src="assets/images/logo.png" alt="NAC IIT Jammu Logo"></div>
+            <div class="story-avatar"><img src="assets/images/nac_logo.svg" alt="NAC IIT Jammu Logo"></div>
             <div class="story-user">
               <h4>nac_iitjmu</h4>
               <span>Sonamarg & Zojila Pass</span>
@@ -296,7 +295,7 @@ full_html = f'''<!DOCTYPE html>
         <!-- Story 2 -->
         <div class="story-card slide-up">
           <div class="story-header">
-            <div class="story-avatar"><img src="assets/images/logo.png" alt="NAC IIT Jammu Logo"></div>
+            <div class="story-avatar"><img src="assets/images/nac_logo.svg" alt="NAC IIT Jammu Logo"></div>
             <div class="story-user">
               <h4>nac_iitjmu</h4>
               <span>Bir Billing Take-Off</span>
@@ -318,7 +317,7 @@ full_html = f'''<!DOCTYPE html>
         <!-- Story 3 -->
         <div class="story-card slide-up">
           <div class="story-header">
-            <div class="story-avatar"><img src="assets/images/logo.png" alt="NAC IIT Jammu Logo"></div>
+            <div class="story-avatar"><img src="assets/images/nac_logo.svg" alt="NAC IIT Jammu Logo"></div>
             <div class="story-user">
               <h4>nac_iitjmu</h4>
               <span>Devi Pindi Sacred Stream</span>
@@ -340,7 +339,7 @@ full_html = f'''<!DOCTYPE html>
         <!-- Story 4 -->
         <div class="story-card slide-up">
           <div class="story-header">
-            <div class="story-avatar"><img src="assets/images/logo.png" alt="NAC IIT Jammu Logo"></div>
+            <div class="story-avatar"><img src="assets/images/nac_logo.svg" alt="NAC IIT Jammu Logo"></div>
             <div class="story-user">
               <h4>nac_iitjmu</h4>
               <span>Bhaderwah Snow Trail</span>
@@ -423,7 +422,7 @@ full_html = f'''<!DOCTYPE html>
     </div>
   </section>
 
-  <!-- ===================== CONTINUOUS PHOTO STREAM (NO ALBUMS / NO FILTERS) ===================== -->
+  <!-- ===================== CONTINUOUS PHOTO STREAM ===================== -->
   <section class="bg-alt" id="gallery">
     <div class="container">
       <div class="section-header slide-up">
@@ -559,8 +558,8 @@ full_html = f'''<!DOCTYPE html>
       <div class="footer-grid">
         <div class="footer-col">
           <div class="logo" style="margin-bottom: 1rem;">
-            <img src="assets/images/logo.png" alt="Nature and Adventure Club Logo">
-            <span>Nature & Adventure Club</span>
+            <img src="assets/images/nac_logo.svg" alt="Nature and Adventure Club Logo">
+            <span>NAC IIT Jammu</span>
           </div>
           <p style="color: #94A3B8; font-size: 0.95rem; line-height: 1.6;">Bringing together student mountaineers and nature lovers at IIT Jammu — one trail at a time.</p>
         </div>
@@ -609,4 +608,4 @@ full_html = f'''<!DOCTYPE html>
 with open(INDEX_HTML, "w", encoding="utf-8") as f:
     f.write(full_html)
 
-print("index.html updated with clean 50+ photo stream and 0 album filter tabs!")
+print("index.html updated with clean SVG logo emblem and non-overlapping navbar HTML!")

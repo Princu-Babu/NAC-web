@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="100%" stop-color="#081C15"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F4A261"/>
+      <stop offset="100%" stop-color="#E76F51"/>
+    </linearGradient>
+    <linearGradient id="snowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Ring -->
+  <circle cx="100" cy="100" r="96" fill="url(#bgGrad)" stroke="#E76F51" stroke-width="5"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#2A9D8F" stroke-width="2" stroke-dasharray="4,4"/>
+
+  <!-- Sun -->
+  <circle cx="100" cy="85" r="28" fill="url(#sunGrad)"/>
+
+  <!-- Background Mountain Peak -->
+  <polygon points="50,135 100,60 150,135" fill="#2D6A4F"/>
+  <polygon points="100,60 150,135 125,135" fill="#1B4332"/>
+  <polygon points="100,60 85,82 100,78 115,82" fill="url(#snowGrad)"/>
+
+  <!-- Foreground Mountain Peak -->
+  <polygon points="25,145 75,70 125,145" fill="#40916C"/>
+  <polygon points="75,70 125,145 100,145" fill="#2D6A4F"/>
+  <polygon points="75,70 60,92 75,88 90,92" fill="url(#snowGrad)"/>
+
+  <!-- River / Trail Stream -->
+  <path d="M 85,145 Q 95,160 100,180 Q 105,160 115,145 Z" fill="#2A9D8F"/>
+
+  <!-- Inner Compass Stars / Dots -->
+  <circle cx="100" cy="20" r="3" fill="#E76F51"/>
+  <circle cx="180" cy="100" r="3" fill="#E76F51"/>
+  <circle cx="100" cy="180" r="3" fill="#E76F51"/>
+  <circle cx="20" cy="100" r="3" fill="#E76F51"/>
+</svg>
