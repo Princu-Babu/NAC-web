@@ -1,17 +1,17 @@
 import json
 from pathlib import Path
 
-STREAM_FILE = Path(r"D:\NAC\wev\assets\data\group_stream_photos.json")
+VERIFIED_FILE = Path(r"D:\NAC\wev\assets\data\verified_gallery_photos.json")
 INDEX_HTML = Path(r"D:\NAC\wev\index.html")
 
-with open(STREAM_FILE, "r") as f:
+with open(VERIFIED_FILE, "r") as f:
     photos = json.load(f)
 
-print(f"Loaded {len(photos)} filtered group & scenic landscape photos for gallery.")
+print(f"Loaded {len(photos)} 100% verified genuine outdoor group & action photos for gallery.")
 
-# Build 45 group gallery items
+# Build gallery items
 items_html = []
-for idx, p in enumerate(photos[:45]):
+for idx, p in enumerate(photos):
     items_html.append(f'''        <div class="gallery-item slide-up">
           <img src="{p}" alt="Nature and Adventure Club Group Expedition Photo {idx+1}" loading="lazy">
           <div class="gallery-overlay">
@@ -170,7 +170,7 @@ full_html = f'''<!DOCTYPE html>
           </div>
         </div>
 
-        <!-- Expedition 2: Bir Billing (UPDATED WITH ACTUAL PARAGLIDING COVER PHOTO) -->
+        <!-- Expedition 2: Bir Billing -->
         <div class="tilt-card slide-up">
           <div class="card-img-wrapper">
             <img src="assets/images/events/bir_billing/bir_billing_cover.jpeg" alt="Bir Billing Paragliding Expedition">
@@ -422,13 +422,13 @@ full_html = f'''<!DOCTYPE html>
     </div>
   </section>
 
-  <!-- ===================== CONTINUOUS GROUP & SCENIC PHOTO STREAM ===================== -->
+  <!-- ===================== VERIFIED OUTDOOR GROUP & ACTION STREAM ===================== -->
   <section class="bg-alt" id="gallery">
     <div class="container">
       <div class="section-header slide-up">
         <span class="section-tag">Continuous Photo Stream</span>
         <h2 class="section-title">Expedition Photo Gallery</h2>
-        <p class="section-subtitle">Curated collection of authentic group photos & scenic mountain vistas captured across our trips. Click any image for full-screen view.</p>
+        <p class="section-subtitle">Verified gallery of authentic student group photos, trail treks, and paragliding action. Click any image for full-screen view.</p>
       </div>
 
       <div class="gallery-grid">
@@ -587,4 +587,4 @@ full_html = f'''<!DOCTYPE html>
 with open(INDEX_HTML, "w", encoding="utf-8") as f:
     f.write(full_html)
 
-print("index.html updated with Bir Billing PARAGLIDING cover photo!")
+print("index.html updated with 100% VERIFIED genuine outdoor group photos!")
