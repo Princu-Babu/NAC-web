@@ -60,10 +60,10 @@ full_html = f'''<!DOCTYPE html>
     </div>
   </nav>
 
-  <!-- ===================== HERO SECTION ===================== -->
+  <!-- ===================== HERO SECTION (UPDATED WITH KASHMIR_30 HERO COVER) ===================== -->
   <section class="hero" id="hero">
     <div class="hero-bg-wrapper">
-      <img src="assets/images/must_have/kashmir_group.jpeg" alt="Nature and Adventure Club Kashmir Expedition Group" class="hero-bg">
+      <img src="assets/images/hero_cover.jpg" alt="Nature and Adventure Club Kashmir Expedition Cover" class="hero-bg">
     </div>
     <div class="hero-overlay"></div>
 
@@ -156,7 +156,7 @@ full_html = f'''<!DOCTYPE html>
         <!-- Expedition 1: Kashmir -->
         <div class="tilt-card slide-up">
           <div class="card-img-wrapper">
-            <img src="assets/images/must_have/kashmir_group.jpeg" alt="Kashmir Chapter Expedition">
+            <img src="assets/images/hero_cover.jpg" alt="Kashmir Chapter Expedition">
             <span class="card-badge badge-difficult">3520m Altitude</span>
           </div>
           <div class="card-body">
@@ -280,7 +280,7 @@ full_html = f'''<!DOCTYPE html>
             </div>
           </div>
           <div class="story-media">
-            <img src="assets/images/must_have/kashmir_group.jpeg" alt="Sonamarg Expedition">
+            <img src="assets/images/hero_cover.jpg" alt="Sonamarg Expedition">
           </div>
           <div class="story-caption-box">
             <p>Post end-sems, the club headed to Srinagar & Sonamarg — chased glaciers at Zojila Pass, and breathed in the cleanest air at Thajiwas! 🏔️❄️</p>
@@ -587,4 +587,4 @@ full_html = f'''<!DOCTYPE html>
 with open(INDEX_HTML, "w", encoding="utf-8") as f:
     f.write(full_html)
 
-print("index.html updated with 100% VERIFIED genuine outdoor group photos!")
+print("index.html updated with kashmir_30.jpg as main Hero banner cover!")
