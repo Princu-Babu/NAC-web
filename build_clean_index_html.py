@@ -268,7 +268,7 @@ full_html = f'''<!DOCTYPE html>
     </div>
   </section>
 
-  <!-- ===================== INSTAGRAM CHRONICLES & STORIES ===================== -->
+  <!-- ===================== INSTAGRAM CHRONICLES & STORIES (BHADERWAH CARD REMOVED) ===================== -->
   <section class="stories-section bg-white" id="stories">
     <div class="container">
       <div class="section-header slide-up">
@@ -279,7 +279,7 @@ full_html = f'''<!DOCTYPE html>
 
       <div class="stories-grid">
         
-        <!-- Story 1 -->
+        <!-- Story 1: Kashmir -->
         <div class="story-card slide-up">
           <div class="story-header">
             <div class="story-avatar"><img src="assets/images/logo.png" alt="NAC IIT Jammu Official Logo"></div>
@@ -301,7 +301,7 @@ full_html = f'''<!DOCTYPE html>
           </div>
         </div>
 
-        <!-- Story 2 -->
+        <!-- Story 2: Bir Billing -->
         <div class="story-card slide-up">
           <div class="story-header">
             <div class="story-avatar"><img src="assets/images/logo.png" alt="NAC IIT Jammu Official Logo"></div>
@@ -323,7 +323,7 @@ full_html = f'''<!DOCTYPE html>
           </div>
         </div>
 
-        <!-- Story 3 -->
+        <!-- Story 3: Triund Ridge Banner -->
         <div class="story-card slide-up">
           <div class="story-header">
             <div class="story-avatar"><img src="assets/images/logo.png" alt="NAC IIT Jammu Official Logo"></div>
@@ -337,28 +337,6 @@ full_html = f'''<!DOCTYPE html>
           </div>
           <div class="story-caption-box">
             <p>Conquered the Triund Ridge summit! Unfurled the Nature and Adventure Club banner at 2850m under the Dhauladhar skies 🏔️ Banner: Discover, Cherish, Preserve!</p>
-          </div>
-          <div class="story-actions">
-            <i class="fa-solid fa-heart" style="color: #E1306C;"></i>
-            <i class="fa-regular fa-comment"></i>
-            <i class="fa-regular fa-paper-plane"></i>
-          </div>
-        </div>
-
-        <!-- Story 4 -->
-        <div class="story-card slide-up">
-          <div class="story-header">
-            <div class="story-avatar"><img src="assets/images/logo.png" alt="NAC IIT Jammu Official Logo"></div>
-            <div class="story-user">
-              <h4>nac_iitjmu</h4>
-              <span>Devi Pindi Stream</span>
-            </div>
-          </div>
-          <div class="story-media">
-            <img src="assets/images/events/devipindi/devi_pindi_1.jpg" alt="Devi Pindi Canyon">
-          </div>
-          <div class="story-caption-box">
-            <p>A mystical stream-side trail cutting through steep rock gorges to an ancient mountain shrine hidden deep in the forest gorge 🌊🌿</p>
           </div>
           <div class="story-actions">
             <i class="fa-solid fa-heart" style="color: #E1306C;"></i>
@@ -596,4 +574,4 @@ full_html = f'''<!DOCTYPE html>
 with open(INDEX_HTML, "w", encoding="utf-8") as f:
     f.write(full_html)
 
-print("index.html updated with official uploaded club logo png!")
+print("index.html updated: Bhaderwah story card removed completely!")
