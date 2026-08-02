@@ -1,0 +1,6 @@
+assets/images/raw_trips/
+*.zip
+*.crdownload
+ebsb_ref/
+node_modules/
+.git/

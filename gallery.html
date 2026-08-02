@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery | Nature and Adventure Club IIT Jammu</title>
+  <meta name="description" content="Explore high-resolution authentic photos from our expeditions to Kashmir, Devi Pindi, Bir Billing, Triund Peak, Bhaderwah Snow Trek, and Patnitop.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="page-transition"></div>
+
+  <!-- Navigation Header -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/images/logo.png" alt="NAC IIT Jammu Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="logo-icon" style="display:none;"><i class="fa-solid fa-mountain-sun"></i></div>
+        <span>Nature & Adventure Club <span style="color: var(--saffron); font-size: 0.9rem; font-weight: 500;">| IIT Jammu</span></span>
+      </a>
+      
+      <button class="mobile-menu-btn" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header slide-in-left">
+    <div class="container">
+      <h1>Expedition Gallery</h1>
+      <p>Breathtaking vistas, summit moments, and student camaraderie captured across Himalayan trails.</p>
+    </div>
+  </header>
+
+  <!-- Gallery Controls & Grid Section -->
+  <section class="bg-white">
+    <div class="container">
+      
+      <!-- Category Filter Buttons -->
+      <div class="gallery-filters slide-up" style="margin-bottom: 40px;">
+        <button class="filter-btn active" data-filter="all"><i class="fa-solid fa-layer-group"></i> All Memories</button>
+        <button class="filter-btn" data-filter="kashmir"><i class="fa-solid fa-mountain-city"></i> Kashmir Chapter</button>
+        <button class="filter-btn" data-filter="devipindi"><i class="fa-solid fa-water"></i> Devi Pindi Trek</button>
+        <button class="filter-btn" data-filter="bir_billing"><i class="fa-solid fa-wind"></i> Bir Billing</button>
+        <button class="filter-btn" data-filter="triund"><i class="fa-solid fa-campground"></i> Triund Peak</button>
+        <button class="filter-btn" data-filter="bhaderwah"><i class="fa-solid fa-snowflake"></i> Bhaderwah Snow</button>
+        <button class="filter-btn" data-filter="patnitop"><i class="fa-solid fa-tree"></i> Patnitop</button>
+      </div>
+
+      <!-- Gallery Photo Grid -->
+      <div class="gallery-grid">
+        
+        <!-- Kashmir 1 -->
+        <div class="gallery-item slide-up delay-100" data-category="kashmir">
+          <img src="assets/images/must_have/kashmir_group.jpeg" alt="Kashmir Chapter Group Shot at Sonamarg">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Sonamarg Expedition Group 🏔️</span>
+          </div>
+        </div>
+
+        <!-- Kashmir 2 -->
+        <div class="gallery-item slide-up delay-200" data-category="kashmir">
+          <img src="assets/images/must_have/kashmir_scenic.jpeg" alt="Kashmir Valley & Zojila Pass Scenic Vista">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Zojila Pass Ridge View</span>
+          </div>
+        </div>
+
+        <!-- Kashmir 3 -->
+        <div class="gallery-item slide-up delay-300" data-category="kashmir">
+          <img src="assets/images/events/kashmir/kashmir_1.jpg" alt="Sonamarg Thajiwas Glacier Trek">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Thajiwas Glacier Summit</span>
+          </div>
+        </div>
+
+        <!-- Devi Pindi 1 -->
+        <div class="gallery-item slide-up delay-100" data-category="devipindi">
+          <img src="assets/images/events/devipindi/devipindi_hero.jpg" alt="Devi Pindi Sacred Canyon Stream Trail">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Devi Pindi Canyon Trail 🌊</span>
+          </div>
+        </div>
+
+        <!-- Devi Pindi 2 -->
+        <div class="gallery-item slide-up delay-200" data-category="devipindi">
+          <img src="assets/images/events/devipindi/IMG_6201.JPG" alt="Devi Pindi Waterfall Crossing">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Stream Crossing & Canyon Gorge</span>
+          </div>
+        </div>
+
+        <!-- Devi Pindi 3 -->
+        <div class="gallery-item slide-up delay-300" data-category="devipindi">
+          <img src="assets/images/events/devipindi/IMG_6214.JPG" alt="Devi Pindi Trekkers Summit Group">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Devi Pindi Shrine Reach ⛺</span>
+          </div>
+        </div>
+
+        <!-- Bir Billing 1 -->
+        <div class="gallery-item slide-up delay-100" data-category="bir_billing">
+          <img src="assets/images/must_have/bir_billing_group_another.jpeg" alt="Bir Billing Landing Site Team Group">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Bir Billing Paragliders Team 🪂</span>
+          </div>
+        </div>
+
+        <!-- Bir Billing 2 -->
+        <div class="gallery-item slide-up delay-200" data-category="bir_billing">
+          <img src="assets/images/must_have/bir_billing_scenic.jpeg" alt="Bir Billing Widescreen Mountain View">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Bir Billing Take-Off Peak (2400m)</span>
+          </div>
+        </div>
+
+        <!-- Bir Billing 3 -->
+        <div class="gallery-item slide-up delay-300" data-category="bir_billing">
+          <img src="assets/images/must_have/bir_billing_group.png" alt="Bir Billing Paragliding Group Banner">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Landing Grounds & Sunset Horizon</span>
+          </div>
+        </div>
+
+        <!-- Triund 1 -->
+        <div class="gallery-item slide-up delay-100" data-category="triund">
+          <img src="assets/images/events/triund/triund_hero.jpg" alt="Triund Ridge Camping View">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Triund Ridge Starlit Camp ⛺</span>
+          </div>
+        </div>
+
+        <!-- Bhaderwah 1 -->
+        <div class="gallery-item slide-up delay-200" data-category="bhaderwah">
+          <img src="assets/images/events/bhaderwah/bhaderwah_hero.jpg" alt="Bhaderwah Snow Trail Expedition">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Bhaderwah Winter Snow Trail ❄️</span>
+          </div>
+        </div>
+
+        <!-- Patnitop 1 -->
+        <div class="gallery-item slide-up delay-300" data-category="patnitop">
+          <img src="assets/images/events/patnitop/patnitop_hero.jpg" alt="Patnitop & Nathatop Pine Meadow">
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Patnitop Pine Woods & Snowfall</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Lightbox Modal -->
+  <div class="lightbox-modal" id="lightbox-modal">
+    <span class="lightbox-close" id="lightbox-close">&times;</span>
+    <div class="lightbox-nav lightbox-prev" id="lightbox-prev"><i class="fa-solid fa-chevron-left"></i></div>
+    <div class="lightbox-content">
+      <img src="" alt="Full Resolution Expedition View" id="lightbox-img">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+    <div class="lightbox-nav lightbox-next" id="lightbox-next"><i class="fa-solid fa-chevron-right"></i></div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo" style="color: white; margin-bottom: 20px;">
+            <div class="logo-icon" style="background: white; color: var(--primary);">
+              <i class="fa-solid fa-mountain-sun"></i>
+            </div>
+            <span>Nature & Adventure Club<br><span style="font-size: 0.85rem; font-weight: 400; color: #CBD5E1;">IIT Jammu</span></span>
+          </div>
+          <p style="color: #CBD5E1; margin-bottom: 20px; font-size: 0.95rem;">Exploring the wild, protecting the mountains, and creating lifelong student memories.</p>
+          <div style="display: flex; gap: 15px;">
+            <a href="#" style="font-size: 1.4rem; color: #CBD5E1;"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" style="font-size: 1.4rem; color: #CBD5E1;"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://wa.me/917015343304" target="_blank" style="font-size: 1.4rem; color: #CBD5E1;"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="events.html">Events & Treks</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="team.html">Team & Coordinators</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact Info</h3>
+          <ul>
+            <li><i class="fa-solid fa-envelope" style="margin-right: 10px; color: var(--saffron);"></i> nac@iitjammu.ac.in</li>
+            <li><i class="fa-solid fa-phone" style="margin-right: 10px; color: var(--saffron);"></i> +91 7015343304</li>
+            <li><i class="fa-solid fa-location-dot" style="margin-right: 10px; color: var(--saffron);"></i> IIT Jammu, Jagti Campus, Nagrota, Jammu - 181221</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Club Leadership</h3>
+          <ul>
+            <li><strong>Faculty In-Charge:</strong><br>Dr. Ved Prakash Ranjan</li>
+            <li style="margin-top: 10px;"><strong>Club Coordinator:</strong><br>Nitish Rathee (+91 7015343304)</li>
+            <li style="margin-top: 10px;"><strong>Co-Coordinator:</strong><br>Priyanka</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Nature and Adventure Club, IIT Jammu. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

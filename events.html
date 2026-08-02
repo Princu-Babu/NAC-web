@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events & Treks | Nature and Adventure Club IIT Jammu</title>
+  <meta name="description" content="Explore and filter Himalayan treks, paragliding excursions, and wilderness camping events organized by Nature and Adventure Club IIT Jammu.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="page-transition"></div>
+
+  <!-- Navigation Header -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/images/logo.png" alt="NAC IIT Jammu Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="logo-icon" style="display:none;"><i class="fa-solid fa-mountain-sun"></i></div>
+        <span>Nature & Adventure Club <span style="color: var(--saffron); font-size: 0.9rem; font-weight: 500;">| IIT Jammu</span></span>
+      </a>
+      
+      <button class="mobile-menu-btn" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="events.html" class="active">Events</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header slide-in-left">
+    <div class="container">
+      <h1>Events & Treks</h1>
+      <p>Filter through our Himalayan expeditions, weekend ridge treks, paragliding ventures, and wilderness camps.</p>
+    </div>
+  </header>
+
+  <!-- Events Listing & Filter Section -->
+  <section class="bg-white">
+    <div class="container">
+      
+      <!-- Filter Category Buttons -->
+      <div class="category-tabs slide-up">
+        <button class="tab-btn active" data-filter="all">All Treks & Events</button>
+        <button class="tab-btn" data-filter="kashmir">Kashmir Chapter</button>
+        <button class="tab-btn" data-filter="devipindi">Devi Pindi</button>
+        <button class="tab-btn" data-filter="bir_billing">Bir Billing</button>
+        <button class="tab-btn" data-filter="triund">Triund</button>
+        <button class="tab-btn" data-filter="bhaderwah">Bhaderwah</button>
+        <button class="tab-btn" data-filter="patnitop">Patnitop</button>
+      </div>
+
+      <!-- Event Cards List -->
+      <div class="events-list" style="margin-top: 30px;">
+
+        <!-- Card 1: Kashmir Chapter -->
+        <div class="event-card slide-up delay-100" data-category="kashmir">
+          <div class="event-img">
+            <img src="assets/images/events/kashmir/kashmir_group.jpeg" alt="Kashmir Chapter Trek" onerror="this.src='assets/images/must_have/kashmir_group.jpeg';">
+          </div>
+          <div class="event-details">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+                <span class="event-badge badge-difficult">Difficult • 3520m</span>
+                <span style="font-size: 0.85rem; font-weight: 600; color: var(--saffron);"><i class="fa-regular fa-calendar-check"></i> June 2026</span>
+              </div>
+              <h2 style="font-size: 1.5rem; color: var(--navy-blue); margin: 10px 0 8px;">Kashmir Chapter High-Altitude Expedition</h2>
+              <div class="event-meta">
+                <span><i class="fa-solid fa-location-dot"></i> Sonamarg & Zojila Pass, J&K</span>
+                <span><i class="fa-solid fa-users"></i> 45 Trekkers</span>
+                <span><i class="fa-solid fa-clock"></i> 4 Days / 3 Nights</span>
+              </div>
+              <p style="color: #475569; font-size: 0.98rem; margin-bottom: 20px;">
+                A signature alpine expedition pushing beyond Sonamarg's golden meadows to snow-capped passes of Zojila. Trekkers negotiated snow slopes, icy stream crossings, and high-altitude ridge bivouacs with full safety escort.
+              </p>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+              <a href="gallery.html" class="btn btn-outline" style="padding: 8px 18px; font-size: 0.88rem;"><i class="fa-solid fa-images"></i> View Photos</a>
+              <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.88rem;"><i class="fa-solid fa-paper-plane"></i> Register Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Devi Pindi Trek -->
+        <div class="event-card slide-up delay-200" data-category="devipindi">
+          <div class="event-img">
+            <img src="assets/images/events/devipindi/devipindi_hero.jpg" alt="Devi Pindi Trek" onerror="this.src='assets/images/events/devipindi/devi_pindi_1.jpg';">
+          </div>
+          <div class="event-details">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+                <span class="event-badge badge-moderate">Moderate • 2100m</span>
+                <span style="font-size: 0.85rem; font-weight: 600; color: var(--saffron);"><i class="fa-regular fa-calendar-check"></i> October 2025</span>
+              </div>
+              <h2 style="font-size: 1.5rem; color: var(--navy-blue); margin: 10px 0 8px;">Devi Pindi Sacred Canyon Stream Trek</h2>
+              <div class="event-meta">
+                <span><i class="fa-solid fa-location-dot"></i> Reasi, Jammu Region</span>
+                <span><i class="fa-solid fa-users"></i> 80 Trekkers</span>
+                <span><i class="fa-solid fa-clock"></i> 1 Day Excursion</span>
+              </div>
+              <p style="color: #475569; font-size: 0.98rem; margin-bottom: 20px;">
+                An thrilling stream-bed canyon walk navigating through crystal clear mountain brooks, boulder fields, and soaring limestone rock formations to reach the secluded Devi Pindi shrine.
+              </p>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+              <a href="gallery.html" class="btn btn-outline" style="padding: 8px 18px; font-size: 0.88rem;"><i class="fa-solid fa-images"></i> View Photos</a>
+              <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.88rem;"><i class="fa-solid fa-paper-plane"></i> Register Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Bir Billing -->
+        <div class="event-card slide-up delay-300" data-category="bir_billing">
+          <div class="event-img">
+            <img src="assets/images/events/bir_billing/bir_billing_paragliding.jpeg" alt="Bir Billing Paragliding" onerror="this.src='assets/images/events/bir_billing/bir_billing_group.png';">
+          </div>
+          <div class="event-details">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+                <span class="event-badge badge-moderate">Moderate • 2400m</span>
+                <span style="font-size: 0.85rem; font-weight: 600; color: var(--saffron);"><i class="fa-regular fa-calendar-check"></i> November 2025</span>
+              </div>
+              <h2 style="font-size: 1.5rem; color: var(--navy-blue); margin: 10px 0 8px;">Bir Billing Aerial Paragliding & Ridge Expedition</h2>
+              <div class="event-meta">
+                <span><i class="fa-solid fa-location-dot"></i> Bir Billing, Himachal Pradesh</span>
+                <span><i class="fa-solid fa-users"></i> 60 Participants</span>
+                <span><i class="fa-solid fa-clock"></i> 3 Days / 2 Nights</span>
+              </div>
+              <p style="color: #475569; font-size: 0.98rem; margin-bottom: 20px;">
+                Combining high-adrenaline tandem paragliding flights from Billing take-off site (2400m) with tea garden ridge hikes and sunset camping in the heart of Himachal.
+              </p>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+              <a href="gallery.html" class="btn btn-outline" style="padding: 8px 18px; font-size: 0.88rem;"><i class="fa-solid fa-images"></i> View Photos</a>
+              <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.88rem;"><i class="fa-solid fa-paper-plane"></i> Register Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Triund Trek -->
+        <div class="event-card slide-up delay-100" data-category="triund">
+          <div class="event-img">
+            <img src="assets/images/events/triund/triund_hero.jpg" alt="Triund Trek" onerror="this.src='assets/images/events/bir_billing/bir_billing_scenic.jpeg';">
+          </div>
+          <div class="event-details">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+                <span class="event-badge badge-easy">Easy-Moderate • 2850m</span>
+                <span style="font-size: 0.85rem; font-weight: 600; color: var(--saffron);"><i class="fa-regular fa-calendar-check"></i> March 2026</span>
+              </div>
+              <h2 style="font-size: 1.5rem; color: var(--navy-blue); margin: 10px 0 8px;">Triund Crest Trail & Dhauladhar Ridge Trek</h2>
+              <div class="event-meta">
+                <span><i class="fa-solid fa-location-dot"></i> McLeod Ganj, Dharamshala, HP</span>
+                <span><i class="fa-solid fa-users"></i> 50 Trekkers</span>
+                <span><i class="fa-solid fa-clock"></i> 2 Days / 1 Night</span>
+              </div>
+              <p style="color: #475569; font-size: 0.98rem; margin-bottom: 20px;">
+                A spectacular ascent through mixed oak and rhododendron forests to the grassy ridge of Triund, positioned right below the sheer snow walls of the Dhauladhar range.
+              </p>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+              <a href="gallery.html" class="btn btn-outline" style="padding: 8px 18px; font-size: 0.88rem;"><i class="fa-solid fa-images"></i> View Photos</a>
+              <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.88rem;"><i class="fa-solid fa-paper-plane"></i> Register Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5: Bhaderwah Snow Trek -->
+        <div class="event-card slide-up delay-200" data-category="bhaderwah">
+          <div class="event-img">
+            <img src="assets/images/events/bhaderwah/bhaderwah_hero.jpg" alt="Bhaderwah Snow Trek" onerror="this.src='assets/images/events/kashmir/kashmir_1.jpg';">
+          </div>
+          <div class="event-details">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+                <span class="event-badge badge-difficult">Difficult • 3050m</span>
+                <span style="font-size: 0.85rem; font-weight: 600; color: var(--saffron);"><i class="fa-regular fa-calendar-check"></i> January 2026</span>
+              </div>
+              <h2 style="font-size: 1.5rem; color: var(--navy-blue); margin: 10px 0 8px;">Bhaderwah Snow Pass & Winter Wilderness Trek</h2>
+              <div class="event-meta">
+                <span><i class="fa-solid fa-location-dot"></i> Bhaderwah Valley, Doda, J&K</span>
+                <span><i class="fa-solid fa-users"></i> 35 Trekkers</span>
+                <span><i class="fa-solid fa-clock"></i> 3 Days / 2 Nights</span>
+              </div>
+              <p style="color: #475569; font-size: 0.98rem; margin-bottom: 20px;">
+                Winter snow trail testing endurance in sub-zero conditions across the snowbound pine glades of Bhaderwah, known as the Mini Kashmir of Jammu.
+              </p>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+              <a href="gallery.html" class="btn btn-outline" style="padding: 8px 18px; font-size: 0.88rem;"><i class="fa-solid fa-images"></i> View Photos</a>
+              <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.88rem;"><i class="fa-solid fa-paper-plane"></i> Register Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6: Patnitop Camping -->
+        <div class="event-card slide-up delay-300" data-category="patnitop">
+          <div class="event-img">
+            <img src="assets/images/events/patnitop/patnitop_hero.jpg" alt="Patnitop Camping" onerror="this.src='assets/images/events/devipindi/devi_pindi_3.jpg';">
+          </div>
+          <div class="event-details">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+                <span class="event-badge badge-easy">Easy • 2024m</span>
+                <span style="font-size: 0.85rem; font-weight: 600; color: var(--saffron);"><i class="fa-regular fa-calendar-check"></i> April 2026</span>
+              </div>
+              <h2 style="font-size: 1.5rem; color: var(--navy-blue); margin: 10px 0 8px;">Patnitop Wilderness Camping & Outdoor Workshop</h2>
+              <div class="event-meta">
+                <span><i class="fa-solid fa-location-dot"></i> Patnitop Forest Plateau, J&K</span>
+                <span><i class="fa-solid fa-users"></i> 95 Campers</span>
+                <span><i class="fa-solid fa-clock"></i> 2 Days / 1 Night</span>
+              </div>
+              <p style="color: #475569; font-size: 0.98rem; margin-bottom: 20px;">
+                A weekend outdoor camp featuring tent pitching, stargazing, orienteering challenges, and environmental awareness sessions amid dense cedar forest meadows.
+              </p>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+              <a href="gallery.html" class="btn btn-outline" style="padding: 8px 18px; font-size: 0.88rem;"><i class="fa-solid fa-images"></i> View Photos</a>
+              <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.88rem;"><i class="fa-solid fa-paper-plane"></i> Register Interest</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo" style="color: white; margin-bottom: 20px;">
+            <div class="logo-icon" style="background: white; color: var(--primary);">
+              <i class="fa-solid fa-mountain-sun"></i>
+            </div>
+            <span>Nature & Adventure Club<br><span style="font-size: 0.85rem; font-weight: 400; color: #CBD5E1;">IIT Jammu</span></span>
+          </div>
+          <p style="color: #CBD5E1; margin-bottom: 20px; font-size: 0.95rem;">Empowering IIT Jammu students to explore nature, embrace high-altitude wilderness, and master mountain safety ethics.</p>
+          <div style="display: flex; gap: 15px;">
+            <a href="#" style="font-size: 1.4rem; color: #CBD5E1;"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" style="font-size: 1.4rem; color: #CBD5E1;"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://wa.me/917015343304" target="_blank" style="font-size: 1.4rem; color: #CBD5E1;"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="events.html">Events & Treks</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="team.html">Team & Coordinators</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact Info</h3>
+          <ul>
+            <li><i class="fa-solid fa-envelope" style="margin-right: 10px; color: var(--saffron);"></i> nac@iitjammu.ac.in</li>
+            <li><i class="fa-solid fa-phone" style="margin-right: 10px; color: var(--saffron);"></i> +91 7015343304</li>
+            <li><i class="fa-solid fa-location-dot" style="margin-right: 10px; color: var(--saffron);"></i> IIT Jammu, Jagti Campus, NH-44, Nagrota, Jammu - 181221</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Club Leadership</h3>
+          <ul>
+            <li><strong>Faculty In-Charge:</strong><br>Dr. Ved Prakash Ranjan</li>
+            <li style="margin-top: 10px;"><strong>Club Coordinator:</strong><br>Nitish Rathee (+91 7015343304)</li>
+            <li style="margin-top: 10px;"><strong>Co-Coordinator:</strong><br>Priyanka</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Nature and Adventure Club, IIT Jammu. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
