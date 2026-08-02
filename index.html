@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nature and Adventure Club (NAC) at IIT Jammu — Discover, Cherish, Preserve! Join us for treks, adventures, and unforgettable experiences in the Himalayas.">
+    <meta name="keywords" content="NAC, Nature Adventure Club, IIT Jammu, trekking, adventure, hiking, camping, paragliding, Kashmir, Triund, Bir Billing">
+    <meta name="author" content="NAC IIT Jammu">
+    <meta property="og:title" content="NAC — Nature and Adventure Club | IIT Jammu">
+    <meta property="og:description" content="Discover, Cherish, Preserve! Join the adventure with NAC IIT Jammu.">
+    <meta property="og:image" content="assets/images/nac_profile_picture.png">
+    <meta property="og:type" content="website">
+    <title>NAC — Nature and Adventure Club | IIT Jammu</title>
+    <link rel="icon" type="image/png" href="assets/images/nac_profile_picture.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#hero" class="navbar-logo">
+                <img src="assets/images/nac_profile_picture.png" alt="NAC Logo">
+                <span>NAC</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#adventures">Adventures</a></li>
+                <li><a href="#timeline">Timeline</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#testimonials">Voices</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Join Us</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg" style="background-image: url('assets/images/hero_bg.jpg');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="hero-particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">NAC</h1>
+            <p class="hero-subtitle" id="hero-subtitle">Nature and Adventure Club | IIT Jammu</p>
+            <div class="hero-tagline">
+                <span>Discover</span>
+                <span class="dot">·</span>
+                <span>Cherish</span>
+                <span class="dot">·</span>
+                <span>Preserve</span>
+            </div>
+            <a href="#adventures" class="hero-cta">Explore Adventures</a>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll Down</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5v14M5 12l7 7 7-7"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <h2 class="section-title reveal">Who We Are</h2>
+            <p class="section-subtitle reveal delay-1">We're not just explorers — we're protectors, storytellers, and friends.</p>
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <img src="assets/images/bir_billing_group.png" alt="NAC Team at Bir Billing summit holding the Nature and Adventure Club banner">
+                </div>
+                <div class="about-text reveal-right">
+                    <h3>Born for the Wild</h3>
+                    <p>The Nature and Adventure Club (NAC) at IIT Jammu is more than a student organization — it's a family of explorers who believe that nature isn't just a place you visit, but a home you care for.</p>
+                    <p>From the snow-clad peaks of Kashmir to the paragliding skies of Bir Billing, from temple treks at Devipindi to the serene heights of Triund — we chase horizons and create memories that last a lifetime.</p>
+                    <p>We organize treks, camping expeditions, adventure sports, and environmental conservation drives — bringing together students who share a passion for the great outdoors.</p>
+                    <div class="about-stats">
+                        <div class="stat-item reveal-scale delay-1">
+                            <div class="stat-number" data-target="15">0</div>
+                            <div class="stat-label">Trips Organized</div>
+                        </div>
+                        <div class="stat-item reveal-scale delay-2">
+                            <div class="stat-number" data-target="200">0</div>
+                            <div class="stat-label">Happy Adventurers</div>
+                        </div>
+                        <div class="stat-item reveal-scale delay-3">
+                            <div class="stat-number" data-target="10">0</div>
+                            <div class="stat-label">Destinations</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ADVENTURES ===================== -->
+    <section class="adventures" id="adventures">
+        <div class="adventures-container">
+            <h2 class="section-title reveal">Our Adventures</h2>
+            <p class="section-subtitle reveal delay-1">From soaring skies to frozen peaks — every adventure tells a story.</p>
+            <div class="adventures-grid">
+                <div class="adventure-card reveal-scale delay-1">
+                    <img src="assets/images/kashmir_group.jpeg" alt="NAC group at Sonamarg with snow-capped mountains">
+                    <div class="adventure-card-overlay">
+                        <div class="adventure-card-content">
+                            <span class="adventure-card-tag">Multi-day Trip</span>
+                            <h3>Kashmir Chapter</h3>
+                            <p>Mughal Gardens, Shikara rides, Sonamarg glaciers, Zojila Pass, and Thajiwas Glacier — all in one epic trip.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="adventure-card reveal-scale delay-2">
+                    <img src="assets/images/bir_billing_paragliding.jpeg" alt="Paragliding at Bir Billing with clear blue sky">
+                    <div class="adventure-card-overlay">
+                        <div class="adventure-card-content">
+                            <span class="adventure-card-tag">Adventure Sports</span>
+                            <h3>Bir Billing</h3>
+                            <p>The paragliding capital of India — soar through the skies with autumn light and Himalayan views.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="adventure-card reveal-scale delay-3">
+                    <img src="assets/images/post1_kashmir_sonamarg.png" alt="Triund Trek poster with mountain landscapes">
+                    <div class="adventure-card-overlay">
+                        <div class="adventure-card-content">
+                            <span class="adventure-card-tag">Trekking</span>
+                            <h3>Triund Trek</h3>
+                            <p>Embrace the beauty of Triund Peak — a perfect weekend trek from Dharamshala with starlit camping.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="adventure-card reveal-scale delay-1">
+                    <img src="assets/images/kashmir_zojila.jpeg" alt="NAC group at Zojila Pass, Kashmir Chapter">
+                    <div class="adventure-card-overlay">
+                        <div class="adventure-card-content">
+                            <span class="adventure-card-tag">Exploration</span>
+                            <h3>Zojila Pass</h3>
+                            <p>Standing at the mighty pass connecting Kashmir with Ladakh — snow, mountains, and endless beauty.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="adventure-card reveal-scale delay-2">
+                    <img src="assets/images/bir_billing_group2.jpeg" alt="NAC group fun photo looking up at sky">
+                    <div class="adventure-card-overlay">
+                        <div class="adventure-card-content">
+                            <span class="adventure-card-tag">Camping</span>
+                            <h3>Patnitop & Nathatop</h3>
+                            <p>Camping under the stars at Patnitop, trekking through pine forests, and chasing snowfall at Nathatop.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="adventure-card reveal-scale delay-3">
+                    <img src="assets/images/kashmir_photo.jpeg" alt="Friends on Kashmir adventure with mountains behind">
+                    <div class="adventure-card-overlay">
+                        <div class="adventure-card-content">
+                            <span class="adventure-card-tag">Community</span>
+                            <h3>Devipindi Trek</h3>
+                            <p>A cinematic trek through Devipindi — temple trails, panoramic views, and bonds forged on mountain paths.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== TIMELINE ===================== -->
+    <section class="timeline" id="timeline">
+        <div class="timeline-wrapper">
+            <h2 class="section-title reveal">Our Journey</h2>
+            <p class="section-subtitle reveal delay-1">Every trail has a beginning — here's ours.</p>
+            <div class="timeline-container">
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">June 2026</span>
+                        <h3>Kashmir: Sonamarg & Srinagar</h3>
+                        <p>Post end-sems, NAC headed to Srinagar & Sonamarg — chased glaciers at Zojila Pass, breathed in the cleanest air at Thajiwas, explored Mughal Gardens, and stayed on houseboats on Dal Lake.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">April 2026</span>
+                        <h3>Kashmir Chapter Begins</h3>
+                        <p>From chaos to calm — the Kashmir chapter begins. Local markets, Lal Chowk, Shikara rides, and the journey from Jammu to the valley of paradise.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">October 2025</span>
+                        <h3>Bir Billing Adventure</h3>
+                        <p>Autumn light, warm cups of coffee, and the mountains for company. Bir stole our hearts with paragliding, café hopping, and Himalayan autumn vibes.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">September 2025</span>
+                        <h3>Meet the Team Reveal</h3>
+                        <p>"We're not just explorers — we're protectors, storytellers, and friends who believe nature isn't just a place you visit, but a home you care for." The new NAC team was introduced!</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">February 2025</span>
+                        <h3>Bhaderwah Snow Trek</h3>
+                        <p>The journey is merrier always — through snow-covered trails and winter wonderlands of Bhaderwah.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">September 2024</span>
+                        <h3>Triund Trek</h3>
+                        <p>Save the dates — 14-15th September! NAC's flagship Triund Trek returned with breathtaking views from Triund Peak, stargazing, and an unforgettable overnight camp.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">September 2024</span>
+                        <h3>Devipindi Trek</h3>
+                        <p>A cinematic trek to the Devipindi temple — capturing the beauty of the trail through lush green paths and ancient temples perched on hilltops.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section class="gallery" id="gallery">
+        <div class="gallery-container">
+            <h2 class="section-title reveal">Gallery</h2>
+            <p class="section-subtitle reveal delay-1">Moments captured, memories preserved.</p>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal-scale delay-1">
+                    <img src="assets/images/kashmir_group.jpeg" alt="NAC group photo at Sonamarg with snow mountains" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Sonamarg, Kashmir 🏔️</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-scale delay-2">
+                    <img src="assets/images/bir_billing_paragliding.jpeg" alt="Paragliding at Bir Billing" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Bir Billing Paragliding 🪂</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-scale delay-3">
+                    <img src="assets/images/kashmir_zojila.jpeg" alt="NAC group at Zojila Pass" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Zojila Pass, Kashmir 🏔️</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-scale delay-1">
+                    <img src="assets/images/bir_billing_group.png" alt="NAC group at Bir Billing summit with banner" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Bir Billing Summit 🏕️</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-scale delay-2">
+                    <img src="assets/images/kashmir_photo.jpeg" alt="Friends on adventure trip" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Kashmir Memories 💚</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-scale delay-3">
+                    <img src="assets/images/bir_billing_group2.jpeg" alt="Fun group photo looking up with peace signs" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Adventure Squad ✌️</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-scale delay-1">
+                    <img src="assets/images/post1_kashmir_sonamarg.png" alt="Kashmir trip poster collage" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Kashmir Chapter Poster 🌸</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-nav lightbox-prev" aria-label="Previous image">&#10094;</button>
+        <img class="lightbox-image" src="" alt="Gallery fullscreen view">
+        <button class="lightbox-nav lightbox-next" aria-label="Next image">&#10095;</button>
+    </div>
+
+    <!-- ===================== TEAM ===================== -->
+    <section class="team" id="team">
+        <div class="team-container">
+            <h2 class="section-title reveal">Meet Our Team</h2>
+            <p class="section-subtitle reveal delay-1">The heartbeat of NAC — the people who make it all happen.</p>
+            <div class="team-grid">
+                <div class="team-card reveal-scale delay-1">
+                    <div class="team-avatar">
+                        <img src="assets/images/nac_profile_picture.png" alt="Dr. Ved Prakash Ranjan">
+                    </div>
+                    <h3>Dr. Ved Prakash Ranjan</h3>
+                    <p class="team-role">Professor In-Charge</p>
+                    <p class="team-desc">Guiding NAC with vision and mentorship, ensuring every adventure is safe, meaningful, and unforgettable.</p>
+                </div>
+                <div class="team-card reveal-scale delay-2">
+                    <div class="team-avatar">
+                        <img src="assets/images/nac_profile_picture.png" alt="Nitish Rathee">
+                    </div>
+                    <h3>Nitish Rathee</h3>
+                    <p class="team-role">Coordinator</p>
+                    <p class="team-desc">Leading the charge on every expedition, turning wild ideas into legendary adventures for the NAC family.</p>
+                    <div class="team-social">
+                        <a href="https://www.instagram.com/nitish_rathee_12" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+                        </a>
+                        <a href="tel:7015343304" aria-label="Phone">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="team-card reveal-scale delay-3">
+                    <div class="team-avatar">
+                        <img src="assets/images/nac_profile_picture.png" alt="Priyanka">
+                    </div>
+                    <h3>Priyanka</h3>
+                    <p class="team-role">Co-Coordinator</p>
+                    <p class="team-desc">Co-piloting NAC's mission — organizing, coordinating, and making sure no one gets left behind on the trail.</p>
+                    <div class="team-social">
+                        <a href="https://www.instagram.com/priyanka_06117" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section class="testimonials" id="testimonials">
+        <div class="testimonials-wrapper">
+            <h2 class="section-title reveal">Voices from the Trail</h2>
+            <p class="section-subtitle reveal delay-1">What our adventurers say about the experience.</p>
+            <div class="testimonials-carousel">
+                <div class="testimonials-track">
+                    <div class="testimonial-card">
+                        <div class="quote-icon">"</div>
+                        <p>In just 2 days we explored Mughal Gardens, Local Markets, the most happening Lal Chowk, enjoyed Shikara Ride, stayed in a Houseboat, travelled to Sonamarg, played with Snow at Zero Point, and trekked to Thajiwas Glacier. We had it all! ❤️</p>
+                        <span class="quote-source">— Kashmir Chapter, 2026</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon">"</div>
+                        <p>Autumn light, a warm cup of coffee, and the mountains for company. Bir, you have my heart. The paragliding experience was nothing short of magical — flying over the Himalayas with the wind in your face.</p>
+                        <span class="quote-source">— Bir Billing Trip, 2025</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon">"</div>
+                        <p>We're not just explorers — we're protectors, storytellers, and friends who believe nature isn't just a place you visit, but a home you care for. Meet the heartbeat of our club. 🌏💚</p>
+                        <span class="quote-source">— NAC Team Intro, 2025</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon">"</div>
+                        <p>The journey is merrier always. Through snow-covered trails of Bhaderwah, every step brought us closer — to nature, to each other, and to the adventures that define who we are. ❄️🏔️</p>
+                        <span class="quote-source">— Bhaderwah Snow Trek, 2025</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon">"</div>
+                        <p>Embracing the beauty of Triund Trek! The starry skies, the campfire stories, and waking up above the clouds — this is what IIT Jammu students live for outside the classroom.</p>
+                        <span class="quote-source">— Triund Trek, 2024</span>
+                    </div>
+                </div>
+                <div class="testimonials-dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                    <span class="dot" data-index="3"></span>
+                    <span class="dot" data-index="4"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <h2 class="section-title reveal">Get In Touch</h2>
+            <p class="section-subtitle reveal delay-1">Ready to join the adventure? Reach out to us!</p>
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <h3>Let's Connect</h3>
+                    <p>Whether you want to join our next trek, collaborate on an environmental drive, or just say hello — we'd love to hear from you!</p>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div class="contact-item-text">
+                            <h4>Phone</h4>
+                            <p>+91 7015343304</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+                        </div>
+                        <div class="contact-item-text">
+                            <h4>Instagram</h4>
+                            <p><a href="https://www.instagram.com/nac_iitjmu/" target="_blank" rel="noopener noreferrer">@nac_iitjmu</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div class="contact-item-text">
+                            <h4>Location</h4>
+                            <p>IIT Jammu, Jagti, NH-44, PO Nagrota, Jammu — 181221</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper reveal-right">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="form-name" placeholder=" " required>
+                            <label for="form-name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="form-email" placeholder=" " required>
+                            <label for="form-email">Email Address</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="form-subject" placeholder=" ">
+                            <label for="form-subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="form-message" placeholder=" " rows="4" required></textarea>
+                            <label for="form-message">Your Message</label>
+                        </div>
+                        <button type="submit" class="form-submit">
+                            <span>Send Message</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/images/nac_profile_picture.png" alt="NAC Logo">
+                    <p>Nature and Adventure Club, IIT Jammu. Bringing together students who share a passion for the great outdoors — one trail at a time.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/nac_iitjmu/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+                        </a>
+                        <a href="tel:7015343304" aria-label="Call us">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#about">About Us</a>
+                    <a href="#adventures">Adventures</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#team">Team</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Adventures</h4>
+                    <a href="#adventures">Kashmir Trip</a>
+                    <a href="#adventures">Bir Billing</a>
+                    <a href="#adventures">Triund Trek</a>
+                    <a href="#adventures">Devipindi Trek</a>
+                    <a href="#adventures">Patnitop</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nature and Adventure Club, IIT Jammu. All rights reserved. | Discover, Cherish, Preserve!</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script src="index.js"></script>
+</body>
+</html>
