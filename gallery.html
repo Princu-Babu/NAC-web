@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Photo Gallery | Nature and Adventure Club IIT Jammu</title>
-  <meta name="description" content="Explore authentic group photos, mountain vistas, and student camaraderie captured across Himalayan trails — Kashmir, Bir Billing, Triund, Bhaderwah, Patnitop, Kheermala and Devi Pindi.">
+  <meta name="description" content="Explore authentic Himalayan expedition photo albums: Bir Billing Paragliding, Devi Pindi Sacred Canyon Trek, and Kashmir Zojila Expedition captured by Nature & Adventure Club IIT Jammu.">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/animations.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -40,165 +40,342 @@
   <!-- Page Header -->
   <header class="page-header slide-in-left">
     <div class="container">
-      <h1>Expedition Photo Gallery</h1>
-      <p>Authentic group photos, mountain vistas, and moments of student camaraderie captured across Himalayan trails.</p>
+      <h1>Expedition Photo Albums</h1>
+      <p>Authentic group photos, mountain vistas, and high-altitude moments captured across Himalayan trails.</p>
     </div>
   </header>
 
-  <!-- Gallery Controls & Grid Section -->
-  <section class="bg-white">
+  <!-- Featured Trip Albums Showcase Section -->
+  <section class="section-albums">
+    <div class="container">
+      <div class="section-header slide-up" style="text-align: center; margin-bottom: 2.5rem;">
+        <span class="section-tag"><i class="fa-solid fa-folder-open"></i> Curated Trip Albums</span>
+        <h2 style="font-size: 2.2rem; font-weight: 800; color: #0F172A; margin-top: 10px;">Select an Expedition Album</h2>
+        <p style="color: #64748B; font-size: 1.05rem; max-width: 680px; margin: 0.5rem auto 0 auto;">
+          Click any 3D stacked album card below to instantly filter photos from that specific Himalayan trip.
+        </p>
+      </div>
+
+      <div class="trip-albums-grid">
+        
+        <!-- Bir Billing Paragliding Expedition Album Card -->
+        <div class="trip-album-card slide-up" data-trip="bir">
+          <div class="album-stack">
+            <div class="stack-layer stack-back" style="background-image: url('assets/images/trips/bir/thumb/bir_03.jpg');"></div>
+            <div class="stack-layer stack-mid" style="background-image: url('assets/images/trips/bir/thumb/bir_02.jpg');"></div>
+            <div class="stack-layer stack-top" style="background-image: url('assets/images/trips/bir/thumb/bir_01.jpg');">
+              <span class="album-photo-count"><i class="fa-solid fa-camera"></i> 9 Photos</span>
+              <span class="album-badge">2400m Launch</span>
+            </div>
+          </div>
+          <div class="album-info">
+            <div class="album-meta">
+              <span><i class="fa-solid fa-location-dot"></i> Bir Billing, Himachal Pradesh</span>
+              <span class="album-tag">Air Sports & Ridge Trail</span>
+            </div>
+            <h3 class="album-title">Bir Billing Paragliding Expedition</h3>
+            <p class="album-desc">Autumn soaring above Kangra Valley, tandem paragliding, and ridge camping under Himachal skies.</p>
+            <button class="btn-album-action" data-filter="bir">
+              <span>View Expedition Photos (9)</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+        
+        <!-- Devi Pindi Sacred Canyon Trek Album Card -->
+        <div class="trip-album-card slide-up" data-trip="devipindi">
+          <div class="album-stack">
+            <div class="stack-layer stack-back" style="background-image: url('assets/images/trips/devipindi/thumb/devipindi_03.jpg');"></div>
+            <div class="stack-layer stack-mid" style="background-image: url('assets/images/trips/devipindi/thumb/devipindi_02.jpg');"></div>
+            <div class="stack-layer stack-top" style="background-image: url('assets/images/trips/devipindi/thumb/devipindi_01.jpg');">
+              <span class="album-photo-count"><i class="fa-solid fa-camera"></i> 8 Photos</span>
+              <span class="album-badge">Water Stream Trail</span>
+            </div>
+          </div>
+          <div class="album-info">
+            <div class="album-meta">
+              <span><i class="fa-solid fa-location-dot"></i> Reasi, Jammu & Kashmir</span>
+              <span class="album-tag">River Gorge Trail</span>
+            </div>
+            <h3 class="album-title">Devi Pindi Sacred Canyon Trek</h3>
+            <p class="album-desc">A mystical river canyon trail crossing natural rock gorges to reach the revered Devi Pindi shrine.</p>
+            <button class="btn-album-action" data-filter="devipindi">
+              <span>View Expedition Photos (8)</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+        
+        <!-- Kashmir Alpine Chapter Album Card -->
+        <div class="trip-album-card slide-up" data-trip="kashmir">
+          <div class="album-stack">
+            <div class="stack-layer stack-back" style="background-image: url('assets/images/trips/kashmir/thumb/kashmir_03.jpg');"></div>
+            <div class="stack-layer stack-mid" style="background-image: url('assets/images/trips/kashmir/thumb/kashmir_02.jpg');"></div>
+            <div class="stack-layer stack-top" style="background-image: url('assets/images/trips/kashmir/thumb/kashmir_01.jpg');">
+              <span class="album-photo-count"><i class="fa-solid fa-camera"></i> 8 Photos</span>
+              <span class="album-badge">3520m Pass</span>
+            </div>
+          </div>
+          <div class="album-info">
+            <div class="album-meta">
+              <span><i class="fa-solid fa-location-dot"></i> Sonamarg & Zojila Pass, J&K</span>
+              <span class="album-tag">Glacier Exploration</span>
+            </div>
+            <h3 class="album-title">Kashmir Alpine Chapter</h3>
+            <p class="album-desc">Snow-covered peaks at Zojila Pass, pristine alpine lakes, and unforgettable mountain camaraderie.</p>
+            <button class="btn-album-action" data-filter="kashmir">
+              <span>View Expedition Photos (8)</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Full Gallery Grid Section -->
+  <section class="bg-white" id="gallery-grid-section" style="padding: 4rem 0 6rem 0;">
     <div class="container">
       
+      <div class="section-header slide-up" style="text-align: center; margin-bottom: 2rem;">
+        <span class="section-tag" style="background: rgba(27,67,50,0.1); color: var(--primary);"><i class="fa-solid fa-images"></i> Complete Photo Stream</span>
+        <h2 style="font-size: 2rem; font-weight: 800; color: #0F172A; margin-top: 8px;">Expedition Gallery Stream</h2>
+      </div>
+
       <!-- Category Filter Buttons -->
-      <div class="gallery-filters slide-up" style="margin-bottom: 40px;">
-        <button class="filter-btn active" data-filter="all"><i class="fa-solid fa-layer-group"></i> All Photos</button>
-        <button class="filter-btn" data-filter="kashmir"><i class="fa-solid fa-mountain-city"></i> Kashmir Chapter</button>
-        <button class="filter-btn" data-filter="devipindi"><i class="fa-solid fa-water"></i> Devi Pindi Trek</button>
-        <button class="filter-btn" data-filter="bir_billing"><i class="fa-solid fa-wind"></i> Bir Billing</button>
-        <button class="filter-btn" data-filter="triund"><i class="fa-solid fa-campground"></i> Triund Peak</button>
-        <button class="filter-btn" data-filter="bhaderwah"><i class="fa-solid fa-snowflake"></i> Bhaderwah Snow</button>
-        <button class="filter-btn" data-filter="patnitop"><i class="fa-solid fa-tree"></i> Patnitop</button>
-        <button class="filter-btn" data-filter="kheermala"><i class="fa-solid fa-mountain"></i> Kheermala</button>
+      <div class="gallery-filters slide-up">
+        <button class="filter-btn active" data-filter="all"><i class="fa-solid fa-layer-group"></i> All Expeditions (25)</button>
+        <button class="filter-btn" data-filter="bir"><i class="fa-solid fa-wind"></i> Bir Billing (9)</button>
+        <button class="filter-btn" data-filter="devipindi"><i class="fa-solid fa-water"></i> Devi Pindi Trek (8)</button>
+        <button class="filter-btn" data-filter="kashmir"><i class="fa-solid fa-snowflake"></i> Kashmir Chapter (8)</button>
       </div>
 
       <!-- Gallery Photo Grid -->
       <div class="gallery-grid">
-
-        <!-- 1: Kashmir - Large group at Zojila Pass -->
-        <div class="gallery-item slide-up delay-100" data-category="kashmir">
-          <img src="assets/images/events/kashmir/kashmir_group.jpeg" alt="Kashmir Group at Zojila Pass" loading="lazy">
+        
+        <div class="gallery-item slide-up" data-category="bir" data-full="assets/images/trips/bir/web/bir_01.jpg" data-caption="Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 1)">
+          <img src="assets/images/trips/bir/thumb/bir_01.jpg" alt="Bir Billing Paragliding Expedition #1" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-wind"></i> Bir #1</span>
           <div class="gallery-overlay">
             <i class="fa-solid fa-magnifying-glass-plus"></i>
-            <span>Kashmir — Group at Zojila Pass</span>
+            <span>Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 1)</span>
           </div>
         </div>
-
-        <!-- 2: Bir Billing - NAC Banner summit group -->
-        <div class="gallery-item slide-up delay-200" data-category="bir_billing">
-          <img src="assets/images/events/bir_billing/bir_billing_group.png" alt="Bir Billing Summit Group with NAC Banner" loading="lazy">
+        
+        <div class="gallery-item slide-up" data-category="bir" data-full="assets/images/trips/bir/web/bir_02.jpg" data-caption="Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 2)">
+          <img src="assets/images/trips/bir/thumb/bir_02.jpg" alt="Bir Billing Paragliding Expedition #2" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-wind"></i> Bir #2</span>
           <div class="gallery-overlay">
             <i class="fa-solid fa-magnifying-glass-plus"></i>
-            <span>Bir Billing — Summit Group</span>
+            <span>Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 2)</span>
           </div>
         </div>
-
-        <!-- 3: Recent - Group at waterfall stream -->
-        <div class="gallery-item slide-up delay-300" data-category="devipindi">
-          <img src="assets/images/events/recent/recent_1.jpg" alt="Group at Waterfall Stream" loading="lazy">
+        
+        <div class="gallery-item slide-up" data-category="bir" data-full="assets/images/trips/bir/web/bir_03.jpg" data-caption="Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 3)">
+          <img src="assets/images/trips/bir/thumb/bir_03.jpg" alt="Bir Billing Paragliding Expedition #3" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-wind"></i> Bir #3</span>
           <div class="gallery-overlay">
             <i class="fa-solid fa-magnifying-glass-plus"></i>
-            <span>Devi Pindi — Waterfall Fun</span>
+            <span>Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 3)</span>
           </div>
         </div>
-
-        <!-- 4: Triund - Scenic camp with colorful tents -->
-        <div class="gallery-item slide-up delay-400" data-category="triund">
-          <img src="assets/images/events/triund/triund_hero.jpg" alt="Triund Campsite with Colorful Tents" loading="lazy">
+        
+        <div class="gallery-item slide-up" data-category="bir" data-full="assets/images/trips/bir/web/bir_04.jpg" data-caption="Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 4)">
+          <img src="assets/images/trips/bir/thumb/bir_04.jpg" alt="Bir Billing Paragliding Expedition #4" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-wind"></i> Bir #4</span>
           <div class="gallery-overlay">
             <i class="fa-solid fa-magnifying-glass-plus"></i>
-            <span>Triund — Base Camp Vista</span>
+            <span>Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 4)</span>
           </div>
         </div>
-
-        <!-- 5: Patnitop - Group with Indian flag -->
-        <div class="gallery-item slide-up delay-100" data-category="patnitop">
-          <img src="assets/images/events/patnitop/patnitop_group.png" alt="Patnitop Group with Indian Flag" loading="lazy">
+        
+        <div class="gallery-item slide-up" data-category="bir" data-full="assets/images/trips/bir/web/bir_05.jpg" data-caption="Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 5)">
+          <img src="assets/images/trips/bir/thumb/bir_05.jpg" alt="Bir Billing Paragliding Expedition #5" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-wind"></i> Bir #5</span>
           <div class="gallery-overlay">
             <i class="fa-solid fa-magnifying-glass-plus"></i>
-            <span>Patnitop — Proud Moments</span>
+            <span>Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 5)</span>
           </div>
         </div>
-
-        <!-- 6: Bir Billing - Circle group selfie -->
-        <div class="gallery-item slide-up delay-200" data-category="bir_billing">
-          <img src="assets/images/events/bir_billing/bir_billing_group2.jpeg" alt="Bir Billing Circle Group" loading="lazy">
+        
+        <div class="gallery-item slide-up" data-category="bir" data-full="assets/images/trips/bir/web/bir_06.jpg" data-caption="Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 6)">
+          <img src="assets/images/trips/bir/thumb/bir_06.jpg" alt="Bir Billing Paragliding Expedition #6" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-wind"></i> Bir #6</span>
           <div class="gallery-overlay">
             <i class="fa-solid fa-magnifying-glass-plus"></i>
-            <span>Bir Billing — Team Circle</span>
+            <span>Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 6)</span>
           </div>
         </div>
-
-        <!-- 7: Kheermala - Large group seated on stone wall -->
-        <div class="gallery-item slide-up delay-300" data-category="kheermala">
-          <img src="assets/images/events/kheermala/kheermala_group.png" alt="Kheermala Group on Stone Wall" loading="lazy">
+        
+        <div class="gallery-item slide-up" data-category="bir" data-full="assets/images/trips/bir/web/bir_07.jpg" data-caption="Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 7)">
+          <img src="assets/images/trips/bir/thumb/bir_07.jpg" alt="Bir Billing Paragliding Expedition #7" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-wind"></i> Bir #7</span>
           <div class="gallery-overlay">
             <i class="fa-solid fa-magnifying-glass-plus"></i>
-            <span>Kheermala — Memories</span>
+            <span>Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 7)</span>
           </div>
         </div>
-
-        <!-- 8: Kashmir - Scenic Zojila group -->
-        <div class="gallery-item slide-up delay-400" data-category="kashmir">
-          <img src="assets/images/events/kashmir/kashmir_scenic.jpeg" alt="Kashmir Zojila Scenic Group" loading="lazy">
+        
+        <div class="gallery-item slide-up" data-category="bir" data-full="assets/images/trips/bir/web/bir_08.jpg" data-caption="Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 8)">
+          <img src="assets/images/trips/bir/thumb/bir_08.jpg" alt="Bir Billing Paragliding Expedition #8" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-wind"></i> Bir #8</span>
           <div class="gallery-overlay">
             <i class="fa-solid fa-magnifying-glass-plus"></i>
-            <span>Kashmir — Zojila Pass Group</span>
+            <span>Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 8)</span>
           </div>
         </div>
-
-        <!-- 9: Recent - Girls group in stream -->
-        <div class="gallery-item slide-up delay-100" data-category="devipindi">
-          <img src="assets/images/events/recent/recent_2.jpg" alt="Group of Girls in Mountain Stream" loading="lazy">
+        
+        <div class="gallery-item slide-up" data-category="bir" data-full="assets/images/trips/bir/web/bir_09.jpg" data-caption="Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 9)">
+          <img src="assets/images/trips/bir/thumb/bir_09.jpg" alt="Bir Billing Paragliding Expedition #9" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-wind"></i> Bir #9</span>
           <div class="gallery-overlay">
             <i class="fa-solid fa-magnifying-glass-plus"></i>
-            <span>Devi Pindi — Stream Vibes</span>
+            <span>Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 9)</span>
           </div>
         </div>
-
-        <!-- 10: Bhaderwah - Stunning winter valley -->
-        <div class="gallery-item slide-up delay-200" data-category="bhaderwah">
-          <img src="assets/images/events/bhaderwah/bhaderwah_hero.jpg" alt="Bhaderwah Snow Valley" loading="lazy">
+        
+        <div class="gallery-item slide-up" data-category="devipindi" data-full="assets/images/trips/devipindi/web/devipindi_01.jpg" data-caption="Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 1)">
+          <img src="assets/images/trips/devipindi/thumb/devipindi_01.jpg" alt="Devi Pindi Sacred Canyon Trek #1" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-water"></i> Devi #1</span>
           <div class="gallery-overlay">
             <i class="fa-solid fa-magnifying-glass-plus"></i>
-            <span>Bhaderwah — Winter Valley</span>
+            <span>Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 1)</span>
           </div>
         </div>
-
-        <!-- 11: Bir Billing - Paragliding action -->
-        <div class="gallery-item slide-up delay-300" data-category="bir_billing">
-          <img src="assets/images/events/bir_billing/bir_billing_scenic.jpeg" alt="Bir Billing Paragliding Adventure" loading="lazy">
+        
+        <div class="gallery-item slide-up" data-category="devipindi" data-full="assets/images/trips/devipindi/web/devipindi_02.jpg" data-caption="Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 2)">
+          <img src="assets/images/trips/devipindi/thumb/devipindi_02.jpg" alt="Devi Pindi Sacred Canyon Trek #2" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-water"></i> Devi #2</span>
           <div class="gallery-overlay">
             <i class="fa-solid fa-magnifying-glass-plus"></i>
-            <span>Bir Billing — Paragliding Thrill</span>
+            <span>Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 2)</span>
           </div>
         </div>
-
-        <!-- 12: Devi Pindi - Mountain trail scenic -->
-        <div class="gallery-item slide-up delay-400" data-category="devipindi">
-          <img src="assets/images/events/devipindi/devipindi_hero.jpg" alt="Devi Pindi Mountain Trail" loading="lazy">
+        
+        <div class="gallery-item slide-up" data-category="devipindi" data-full="assets/images/trips/devipindi/web/devipindi_03.jpg" data-caption="Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 3)">
+          <img src="assets/images/trips/devipindi/thumb/devipindi_03.jpg" alt="Devi Pindi Sacred Canyon Trek #3" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-water"></i> Devi #3</span>
           <div class="gallery-overlay">
             <i class="fa-solid fa-magnifying-glass-plus"></i>
-            <span>Devi Pindi — Trail to the Top</span>
+            <span>Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 3)</span>
           </div>
         </div>
-
-        <!-- 13: Recent - Young trekkers on rocky trail -->
-        <div class="gallery-item slide-up delay-100" data-category="devipindi">
-          <img src="assets/images/events/recent/recent_3.jpg" alt="Group of Trekkers on Rocky Trail" loading="lazy">
+        
+        <div class="gallery-item slide-up" data-category="devipindi" data-full="assets/images/trips/devipindi/web/devipindi_04.jpg" data-caption="Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 4)">
+          <img src="assets/images/trips/devipindi/thumb/devipindi_04.jpg" alt="Devi Pindi Sacred Canyon Trek #4" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-water"></i> Devi #4</span>
           <div class="gallery-overlay">
             <i class="fa-solid fa-magnifying-glass-plus"></i>
-            <span>Devi Pindi — Trail Squad</span>
+            <span>Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 4)</span>
           </div>
         </div>
-
-        <!-- 14: Patnitop - Beautiful snowy village scenic -->
-        <div class="gallery-item slide-up delay-200" data-category="patnitop">
-          <img src="assets/images/events/patnitop/patnitop_hero.jpg" alt="Patnitop Snow Village Scenic" loading="lazy">
+        
+        <div class="gallery-item slide-up" data-category="devipindi" data-full="assets/images/trips/devipindi/web/devipindi_05.jpg" data-caption="Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 5)">
+          <img src="assets/images/trips/devipindi/thumb/devipindi_05.jpg" alt="Devi Pindi Sacred Canyon Trek #5" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-water"></i> Devi #5</span>
           <div class="gallery-overlay">
             <i class="fa-solid fa-magnifying-glass-plus"></i>
-            <span>Patnitop — Winter Wonderland</span>
+            <span>Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 5)</span>
           </div>
         </div>
-
-        <!-- 15: Triund - Group climbing rocky terrain -->
-        <div class="gallery-item slide-up delay-300" data-category="triund">
-          <img src="assets/images/events/triund/triund_group.jpg" alt="Group Climbing Triund Rocky Terrain" loading="lazy">
+        
+        <div class="gallery-item slide-up" data-category="devipindi" data-full="assets/images/trips/devipindi/web/devipindi_06.jpg" data-caption="Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 6)">
+          <img src="assets/images/trips/devipindi/thumb/devipindi_06.jpg" alt="Devi Pindi Sacred Canyon Trek #6" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-water"></i> Devi #6</span>
           <div class="gallery-overlay">
             <i class="fa-solid fa-magnifying-glass-plus"></i>
-            <span>Triund — The Climb</span>
+            <span>Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 6)</span>
           </div>
         </div>
-
+        
+        <div class="gallery-item slide-up" data-category="devipindi" data-full="assets/images/trips/devipindi/web/devipindi_07.jpg" data-caption="Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 7)">
+          <img src="assets/images/trips/devipindi/thumb/devipindi_07.jpg" alt="Devi Pindi Sacred Canyon Trek #7" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-water"></i> Devi #7</span>
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 7)</span>
+          </div>
+        </div>
+        
+        <div class="gallery-item slide-up" data-category="devipindi" data-full="assets/images/trips/devipindi/web/devipindi_08.jpg" data-caption="Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 8)">
+          <img src="assets/images/trips/devipindi/thumb/devipindi_08.jpg" alt="Devi Pindi Sacred Canyon Trek #8" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-water"></i> Devi #8</span>
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 8)</span>
+          </div>
+        </div>
+        
+        <div class="gallery-item slide-up" data-category="kashmir" data-full="assets/images/trips/kashmir/web/kashmir_01.jpg" data-caption="Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 1)">
+          <img src="assets/images/trips/kashmir/thumb/kashmir_01.jpg" alt="Kashmir Alpine Chapter #1" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-snowflake"></i> Kashmir #1</span>
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 1)</span>
+          </div>
+        </div>
+        
+        <div class="gallery-item slide-up" data-category="kashmir" data-full="assets/images/trips/kashmir/web/kashmir_02.jpg" data-caption="Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 2)">
+          <img src="assets/images/trips/kashmir/thumb/kashmir_02.jpg" alt="Kashmir Alpine Chapter #2" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-snowflake"></i> Kashmir #2</span>
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 2)</span>
+          </div>
+        </div>
+        
+        <div class="gallery-item slide-up" data-category="kashmir" data-full="assets/images/trips/kashmir/web/kashmir_03.jpg" data-caption="Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 3)">
+          <img src="assets/images/trips/kashmir/thumb/kashmir_03.jpg" alt="Kashmir Alpine Chapter #3" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-snowflake"></i> Kashmir #3</span>
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 3)</span>
+          </div>
+        </div>
+        
+        <div class="gallery-item slide-up" data-category="kashmir" data-full="assets/images/trips/kashmir/web/kashmir_04.jpg" data-caption="Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 4)">
+          <img src="assets/images/trips/kashmir/thumb/kashmir_04.jpg" alt="Kashmir Alpine Chapter #4" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-snowflake"></i> Kashmir #4</span>
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 4)</span>
+          </div>
+        </div>
+        
+        <div class="gallery-item slide-up" data-category="kashmir" data-full="assets/images/trips/kashmir/web/kashmir_05.jpg" data-caption="Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 5)">
+          <img src="assets/images/trips/kashmir/thumb/kashmir_05.jpg" alt="Kashmir Alpine Chapter #5" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-snowflake"></i> Kashmir #5</span>
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 5)</span>
+          </div>
+        </div>
+        
+        <div class="gallery-item slide-up" data-category="kashmir" data-full="assets/images/trips/kashmir/web/kashmir_06.jpg" data-caption="Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 6)">
+          <img src="assets/images/trips/kashmir/thumb/kashmir_06.jpg" alt="Kashmir Alpine Chapter #6" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-snowflake"></i> Kashmir #6</span>
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 6)</span>
+          </div>
+        </div>
+        
+        <div class="gallery-item slide-up" data-category="kashmir" data-full="assets/images/trips/kashmir/web/kashmir_07.jpg" data-caption="Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 7)">
+          <img src="assets/images/trips/kashmir/thumb/kashmir_07.jpg" alt="Kashmir Alpine Chapter #7" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-snowflake"></i> Kashmir #7</span>
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 7)</span>
+          </div>
+        </div>
+        
+        <div class="gallery-item slide-up" data-category="kashmir" data-full="assets/images/trips/kashmir/web/kashmir_08.jpg" data-caption="Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 8)">
+          <img src="assets/images/trips/kashmir/thumb/kashmir_08.jpg" alt="Kashmir Alpine Chapter #8" loading="lazy">
+          <span class="gallery-trip-badge"><i class="fa-solid fa-snowflake"></i> Kashmir #8</span>
+          <div class="gallery-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+            <span>Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 8)</span>
+          </div>
+        </div>
+        
       </div>
     </div>
   </section>
@@ -227,8 +404,8 @@
           </div>
           <p style="color: #CBD5E1; margin-bottom: 20px; font-size: 0.95rem;">Exploring the wild, protecting the mountains, and creating lifelong student memories.</p>
           <div style="display: flex; gap: 15px;">
-            <a href="#" style="font-size: 1.4rem; color: #CBD5E1;"><i class="fa-brands fa-instagram"></i></a>
-            <a href="#" style="font-size: 1.4rem; color: #CBD5E1;"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/nac_iitjmu/" target="_blank" style="font-size: 1.4rem; color: #CBD5E1;"><i class="fa-brands fa-instagram"></i></a>
+            <a href="mailto:nac@iitjammu.ac.in" style="font-size: 1.4rem; color: #CBD5E1;"><i class="fa-solid fa-envelope"></i></a>
             <a href="https://wa.me/917015343304" target="_blank" style="font-size: 1.4rem; color: #CBD5E1;"><i class="fa-brands fa-whatsapp"></i></a>
           </div>
         </div>
@@ -258,8 +435,8 @@
         <div class="footer-col">
           <h3>Club Leadership</h3>
           <ul>
-            <li><strong>Faculty In-Charge:</strong><br>Dr. Ved Prakash Ranjan</li>
-            <li style="margin-top: 10px;"><strong>Club Coordinator:</strong><br>Nitish Rathee (+91 7015343304)</li>
+            <li><strong>Faculty Advisor:</strong><br>Dr. Ved Prakash Ranjan</li>
+            <li style="margin-top: 10px;"><strong>Club Coordinator:</strong><br>Nitish (+91 7015343304)</li>
             <li style="margin-top: 10px;"><strong>Co-Coordinator:</strong><br>Priyanka</li>
           </ul>
         </div>

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "bir",
+    "title": "Bir Billing Paragliding Expedition",
+    "folder_name": "bir",
+    "location": "Bir Billing, Himachal Pradesh",
+    "tag": "Air Sports & Ridge Trail",
+    "badge": "2400m Launch",
+    "description": "Autumn soaring above Kangra Valley, tandem paragliding, and ridge camping under Himachal skies.",
+    "icon": "fa-wind",
+    "photo_count": 9,
+    "cover_web": "assets/images/trips/bir/web/bir_01.jpg",
+    "cover_thumb": "assets/images/trips/bir/thumb/bir_01.jpg",
+    "photos": [
+      {
+        "id": "bir_1",
+        "original_name": "4d88ef3b-8c5b-4534-9065-9ba46ac2a3d9.JPG",
+        "title": "Bir Billing Paragliding Expedition #1",
+        "caption": "Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 1)",
+        "web_url": "assets/images/trips/bir/web/bir_01.jpg",
+        "thumb_url": "assets/images/trips/bir/thumb/bir_01.jpg",
+        "category": "bir"
+      },
+      {
+        "id": "bir_2",
+        "original_name": "IMG_1041.JPG",
+        "title": "Bir Billing Paragliding Expedition #2",
+        "caption": "Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 2)",
+        "web_url": "assets/images/trips/bir/web/bir_02.jpg",
+        "thumb_url": "assets/images/trips/bir/thumb/bir_02.jpg",
+        "category": "bir"
+      },
+      {
+        "id": "bir_3",
+        "original_name": "IMG_1757 2.JPG",
+        "title": "Bir Billing Paragliding Expedition #3",
+        "caption": "Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 3)",
+        "web_url": "assets/images/trips/bir/web/bir_03.jpg",
+        "thumb_url": "assets/images/trips/bir/thumb/bir_03.jpg",
+        "category": "bir"
+      },
+      {
+        "id": "bir_4",
+        "original_name": "IMG_1878.jpg",
+        "title": "Bir Billing Paragliding Expedition #4",
+        "caption": "Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 4)",
+        "web_url": "assets/images/trips/bir/web/bir_04.jpg",
+        "thumb_url": "assets/images/trips/bir/thumb/bir_04.jpg",
+        "category": "bir"
+      },
+      {
+        "id": "bir_5",
+        "original_name": "IMG_6021.jpg",
+        "title": "Bir Billing Paragliding Expedition #5",
+        "caption": "Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 5)",
+        "web_url": "assets/images/trips/bir/web/bir_05.jpg",
+        "thumb_url": "assets/images/trips/bir/thumb/bir_05.jpg",
+        "category": "bir"
+      },
+      {
+        "id": "bir_6",
+        "original_name": "IMG_6022.jpg",
+        "title": "Bir Billing Paragliding Expedition #6",
+        "caption": "Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 6)",
+        "web_url": "assets/images/trips/bir/web/bir_06.jpg",
+        "thumb_url": "assets/images/trips/bir/thumb/bir_06.jpg",
+        "category": "bir"
+      },
+      {
+        "id": "bir_7",
+        "original_name": "IMG_6023.jpg",
+        "title": "Bir Billing Paragliding Expedition #7",
+        "caption": "Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 7)",
+        "web_url": "assets/images/trips/bir/web/bir_07.jpg",
+        "thumb_url": "assets/images/trips/bir/thumb/bir_07.jpg",
+        "category": "bir"
+      },
+      {
+        "id": "bir_8",
+        "original_name": "IMG_6024.jpg",
+        "title": "Bir Billing Paragliding Expedition #8",
+        "caption": "Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 8)",
+        "web_url": "assets/images/trips/bir/web/bir_08.jpg",
+        "thumb_url": "assets/images/trips/bir/thumb/bir_08.jpg",
+        "category": "bir"
+      },
+      {
+        "id": "bir_9",
+        "original_name": "IMG_6025.jpg",
+        "title": "Bir Billing Paragliding Expedition #9",
+        "caption": "Bir Billing Paragliding Expedition - Bir Billing, Himachal Pradesh (Photo 9)",
+        "web_url": "assets/images/trips/bir/web/bir_09.jpg",
+        "thumb_url": "assets/images/trips/bir/thumb/bir_09.jpg",
+        "category": "bir"
+      }
+    ]
+  },
+  {
+    "id": "devipindi",
+    "title": "Devi Pindi Sacred Canyon Trek",
+    "folder_name": "Devi Pindi",
+    "location": "Reasi, Jammu & Kashmir",
+    "tag": "River Gorge Trail",
+    "badge": "Water Stream Trail",
+    "description": "A mystical river canyon trail crossing natural rock gorges to reach the revered Devi Pindi shrine.",
+    "icon": "fa-water",
+    "photo_count": 8,
+    "cover_web": "assets/images/trips/devipindi/web/devipindi_01.jpg",
+    "cover_thumb": "assets/images/trips/devipindi/thumb/devipindi_01.jpg",
+    "photos": [
+      {
+        "id": "devipindi_1",
+        "original_name": "IMG_6187.JPG",
+        "title": "Devi Pindi Sacred Canyon Trek #1",
+        "caption": "Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 1)",
+        "web_url": "assets/images/trips/devipindi/web/devipindi_01.jpg",
+        "thumb_url": "assets/images/trips/devipindi/thumb/devipindi_01.jpg",
+        "category": "devipindi"
+      },
+      {
+        "id": "devipindi_2",
+        "original_name": "IMG_6192.JPG",
+        "title": "Devi Pindi Sacred Canyon Trek #2",
+        "caption": "Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 2)",
+        "web_url": "assets/images/trips/devipindi/web/devipindi_02.jpg",
+        "thumb_url": "assets/images/trips/devipindi/thumb/devipindi_02.jpg",
+        "category": "devipindi"
+      },
+      {
+        "id": "devipindi_3",
+        "original_name": "IMG_6246.JPG",
+        "title": "Devi Pindi Sacred Canyon Trek #3",
+        "caption": "Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 3)",
+        "web_url": "assets/images/trips/devipindi/web/devipindi_03.jpg",
+        "thumb_url": "assets/images/trips/devipindi/thumb/devipindi_03.jpg",
+        "category": "devipindi"
+      },
+      {
+        "id": "devipindi_4",
+        "original_name": "IMG_6298.JPG",
+        "title": "Devi Pindi Sacred Canyon Trek #4",
+        "caption": "Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 4)",
+        "web_url": "assets/images/trips/devipindi/web/devipindi_04.jpg",
+        "thumb_url": "assets/images/trips/devipindi/thumb/devipindi_04.jpg",
+        "category": "devipindi"
+      },
+      {
+        "id": "devipindi_5",
+        "original_name": "IMG_6308.JPG",
+        "title": "Devi Pindi Sacred Canyon Trek #5",
+        "caption": "Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 5)",
+        "web_url": "assets/images/trips/devipindi/web/devipindi_05.jpg",
+        "thumb_url": "assets/images/trips/devipindi/thumb/devipindi_05.jpg",
+        "category": "devipindi"
+      },
+      {
+        "id": "devipindi_6",
+        "original_name": "IMG_6533.JPG",
+        "title": "Devi Pindi Sacred Canyon Trek #6",
+        "caption": "Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 6)",
+        "web_url": "assets/images/trips/devipindi/web/devipindi_06.jpg",
+        "thumb_url": "assets/images/trips/devipindi/thumb/devipindi_06.jpg",
+        "category": "devipindi"
+      },
+      {
+        "id": "devipindi_7",
+        "original_name": "PHOTO-2026-08-03-00-59-10 2.jpg",
+        "title": "Devi Pindi Sacred Canyon Trek #7",
+        "caption": "Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 7)",
+        "web_url": "assets/images/trips/devipindi/web/devipindi_07.jpg",
+        "thumb_url": "assets/images/trips/devipindi/thumb/devipindi_07.jpg",
+        "category": "devipindi"
+      },
+      {
+        "id": "devipindi_8",
+        "original_name": "PHOTO-2026-08-03-00-59-10.jpg",
+        "title": "Devi Pindi Sacred Canyon Trek #8",
+        "caption": "Devi Pindi Sacred Canyon Trek - Reasi, Jammu & Kashmir (Photo 8)",
+        "web_url": "assets/images/trips/devipindi/web/devipindi_08.jpg",
+        "thumb_url": "assets/images/trips/devipindi/thumb/devipindi_08.jpg",
+        "category": "devipindi"
+      }
+    ]
+  },
+  {
+    "id": "kashmir",
+    "title": "Kashmir Alpine Chapter",
+    "folder_name": "Kashmir",
+    "location": "Sonamarg & Zojila Pass, J&K",
+    "tag": "Glacier Exploration",
+    "badge": "3520m Pass",
+    "description": "Snow-covered peaks at Zojila Pass, pristine alpine lakes, and unforgettable mountain camaraderie.",
+    "icon": "fa-snowflake",
+    "photo_count": 8,
+    "cover_web": "assets/images/trips/kashmir/web/kashmir_01.jpg",
+    "cover_thumb": "assets/images/trips/kashmir/thumb/kashmir_01.jpg",
+    "photos": [
+      {
+        "id": "kashmir_1",
+        "original_name": "IMG_2117.HEIC",
+        "title": "Kashmir Alpine Chapter #1",
+        "caption": "Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 1)",
+        "web_url": "assets/images/trips/kashmir/web/kashmir_01.jpg",
+        "thumb_url": "assets/images/trips/kashmir/thumb/kashmir_01.jpg",
+        "category": "kashmir"
+      },
+      {
+        "id": "kashmir_2",
+        "original_name": "IMG_2173.HEIC",
+        "title": "Kashmir Alpine Chapter #2",
+        "caption": "Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 2)",
+        "web_url": "assets/images/trips/kashmir/web/kashmir_02.jpg",
+        "thumb_url": "assets/images/trips/kashmir/thumb/kashmir_02.jpg",
+        "category": "kashmir"
+      },
+      {
+        "id": "kashmir_3",
+        "original_name": "IMG_2226.HEIC",
+        "title": "Kashmir Alpine Chapter #3",
+        "caption": "Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 3)",
+        "web_url": "assets/images/trips/kashmir/web/kashmir_03.jpg",
+        "thumb_url": "assets/images/trips/kashmir/thumb/kashmir_03.jpg",
+        "category": "kashmir"
+      },
+      {
+        "id": "kashmir_4",
+        "original_name": "IMG_2261.HEIC",
+        "title": "Kashmir Alpine Chapter #4",
+        "caption": "Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 4)",
+        "web_url": "assets/images/trips/kashmir/web/kashmir_04.jpg",
+        "thumb_url": "assets/images/trips/kashmir/thumb/kashmir_04.jpg",
+        "category": "kashmir"
+      },
+      {
+        "id": "kashmir_5",
+        "original_name": "IMG_2310.HEIC",
+        "title": "Kashmir Alpine Chapter #5",
+        "caption": "Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 5)",
+        "web_url": "assets/images/trips/kashmir/web/kashmir_05.jpg",
+        "thumb_url": "assets/images/trips/kashmir/thumb/kashmir_05.jpg",
+        "category": "kashmir"
+      },
+      {
+        "id": "kashmir_6",
+        "original_name": "IMG_2330.HEIC",
+        "title": "Kashmir Alpine Chapter #6",
+        "caption": "Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 6)",
+        "web_url": "assets/images/trips/kashmir/web/kashmir_06.jpg",
+        "thumb_url": "assets/images/trips/kashmir/thumb/kashmir_06.jpg",
+        "category": "kashmir"
+      },
+      {
+        "id": "kashmir_7",
+        "original_name": "IMG_2347.HEIC",
+        "title": "Kashmir Alpine Chapter #7",
+        "caption": "Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 7)",
+        "web_url": "assets/images/trips/kashmir/web/kashmir_07.jpg",
+        "thumb_url": "assets/images/trips/kashmir/thumb/kashmir_07.jpg",
+        "category": "kashmir"
+      },
+      {
+        "id": "kashmir_8",
+        "original_name": "PHOTO-2026-08-03-00-59-11.jpg",
+        "title": "Kashmir Alpine Chapter #8",
+        "caption": "Kashmir Alpine Chapter - Sonamarg & Zojila Pass, J&K (Photo 8)",
+        "web_url": "assets/images/trips/kashmir/web/kashmir_08.jpg",
+        "thumb_url": "assets/images/trips/kashmir/thumb/kashmir_08.jpg",
+        "category": "kashmir"
+      }
+    ]
+  }
+]
