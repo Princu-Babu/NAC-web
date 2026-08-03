@@ -939,7 +939,7 @@ section {
 
 @media (max-width: 768px) {
   .hero-bg {
-    object-position: 68% center !important;
+    object-position: 62% center !important;
   }
   .hero-title { font-size: clamp(2rem, 7.5vw, 3.2rem); letter-spacing: -0.5px; }
   .hero-subtitle { font-size: 1.05rem; }
@@ -959,7 +959,7 @@ section {
 
 @media (max-width: 480px) {
   .hero-bg {
-    object-position: 65% center !important;
+    object-position: 60% center !important;
   }
   .footer-grid { grid-template-columns: 1fr; }
   .hero-slogan-dots { flex-direction: column; gap: 0.4rem; }
