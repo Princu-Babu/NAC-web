@@ -91,13 +91,6 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         };
 
-        // URL Query Parameter auto-filter check (e.g., ?filter=bir)
-        const urlParams = new URLSearchParams(window.location.search);
-        const filterParam = urlParams.get('filter');
-        if (filterParam) {
-            applyFilter(filterParam);
-        }
-
         // Filter button event listeners
         filterButtons.forEach(btn => {
             btn.addEventListener('click', (e) => {

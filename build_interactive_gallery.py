@@ -321,18 +321,7 @@ def get_gallery_css():
 }
 
 .gallery-trip-badge {
-  position: absolute;
-  top: 14px;
-  left: 14px;
-  z-index: 2;
-  background: rgba(15, 23, 42, 0.7);
-  backdrop-filter: blur(6px);
-  color: #ffffff;
-  font-size: 0.75rem;
-  font-weight: 700;
-  padding: 4px 10px;
-  border-radius: 6px;
-  letter-spacing: 0.3px;
+  display: none !important;
 }
 
 /* Lightbox Modal Polish */
@@ -488,7 +477,6 @@ def generate_gallery_html(trips_data):
             gallery_items_html += f"""
         <div class="gallery-item slide-up" data-category="{trip['id']}" data-full="{photo['web_url']}" data-caption="{photo['caption']}">
           <img src="{photo['thumb_url']}" alt="{photo['title']}" loading="lazy">
-          <span class="gallery-trip-badge"><i class="fa-solid {trip['icon']}"></i> {trip['title'].split()[0]} #{idx}</span>
           <div class="gallery-overlay">
             <i class="fa-solid fa-magnifying-glass-plus"></i>
             <span>{photo['caption']}</span>
